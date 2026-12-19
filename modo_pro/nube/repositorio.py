@@ -34,7 +34,8 @@ RUTAS_PROHIBIDAS = [".datos/*", "*/.datos/*", "datos_usuario/*", "conversaciones
                     "config.json", "*/config.json", "metricas.jsonl", "cuota*.json", "aprobados.jsonl", "*.env", ".env*",
                     "*credencial*", "*secret*", "CLAUDE.local.md", "*/CLAUDE.local.md", ".claude/settings.local.json",
                     "*/.claude/settings.local.json", "episodios.jsonl", "*/episodios.jsonl", "lecciones.json", "*/lecciones.json",
-                    "pendientes.json", "*/pendientes.json", "trabajo.json", "*/trabajo.json", "*.pem", "*.key", "*.p12", "id_rsa*", "*.sqlite", "*.db"]
+                    "pendientes.json", "*/pendientes.json", "trabajo.json", "*/trabajo.json", "*.pem", "*.key", "*.p12", "id_rsa*", "*.sqlite", "*.db",
+                    "*.log", "*.log.*", "*/servidor.log"]     # registros: traen rutas, nombres y a veces pedidos del usuario
 BINARIOS_PERMITIDOS = {".png", ".jpg", ".jpeg", ".ico", ".woff2", ".ttf", ".otf", ".gz", ".zip"}
 TIPOS_GRAVES = {"contrasena", "clave_api", "tarjeta", "curp", "rfc", "token"}
 MAXIMO_BYTES = 1_000_000
@@ -147,7 +148,8 @@ class RepoPublico:
         if (carpeta / "MANIFIESTO.json").exists():
             contenido["MANIFIESTO.json"] = (carpeta / "MANIFIESTO.json").read_bytes()
         if contenido:
-            rev.resumen = self.gh.subir_arbol(self.repo, contenido, mensaje)
+            # lo que la guardia rechaza no debe quedar público aunque se haya subido antes (p. ej. con reglas viejas)
+            rev.resumen = self.gh.subir_arbol(self.repo, contenido, mensaje, borrar=sorted(rev.rechazados))
         return rev
 
     def actualizar_habilidades(self, destino: str | Path, carpeta_repo: str = "habilidades_es") -> list[str]:
