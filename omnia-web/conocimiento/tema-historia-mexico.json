@@ -1,0 +1,184 @@
+{
+ "tema": "historia_mexico",
+ "afirmaciones": [
+  {
+   "id": "f7de779c-205e-42cf-883c-b55fe05f4dd1",
+   "texto": "La independencia de México fue la consecuencia de un proceso político y social resuelto por las armas, que puso fin al dominio español mediante una guerra civil multifacética.",
+   "tipo": "definicion",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Independencia de México"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Independencia_de_M%C3%A9xico",
+     "titulo": "Independencia de México",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-08",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La independencia de México fue la consecuencia de un proceso político y social resuelto por las armas, que puso fin al d"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:33.037Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:33.037Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "8c6f31c2-fb68-4490-8f0a-f1eeedd1e718",
+   "texto": "El Día de la Independencia de México se conmemora el 16 de septiembre, aunque las celebraciones principales, como «El Grito de Dolores», se llevan a cabo la noche del 15 de septiembre.",
+   "tipo": "definicion",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Día de la Independencia de México"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_la_Independencia_de_M%C3%A9xico",
+     "titulo": "Día de la Independencia de México",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El Día de la Independencia de México se conmemora el 16 de septiembre, aunque las celebraciones principales, como «El Gr"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:33.037Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:33.037Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "4938a437-f085-4376-a298-3893e4f7f344",
+   "texto": "Retablo de la Independencia de México fue fundado o creado en 1960.",
+   "tipo": "evento",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Retablo de la Independencia de México"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q61753156",
+     "titulo": "Retablo de la Independencia de México",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P571: 1960"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:33.653Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:33.653Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e2a3d3f1-93dc-4dd6-84a9-0e4c0a1ce2d5",
+   "texto": "La Revolución mexicana fue un conflicto armado en México que se inició el 20 de noviembre de 1910 y terminó el 5 de febrero de 1917. Los antecedentes del conflicto se remontan a la situación de México bajo la dictadura conocida como el porfiriato.",
+   "tipo": "definicion",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Revolución mexicana"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_mexicana",
+     "titulo": "Revolución mexicana",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-08",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La Revolución mexicana fue un conflicto armado en México que se inició el 20 de noviembre de 1910 y terminó el 5 de febr"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:34.871Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:34.871Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "aac77be2-4509-4928-aeba-db75b677eb81",
+   "texto": "Se le conoce con el nombre de Centenario de la Revolución Mexicana al grupo de festividades que se realizaron en México para celebrar los 100 años del inicio de la lucha de la Revolución mexicana.",
+   "tipo": "definicion",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Centenario de la Revolución Mexicana"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Centenario_de_la_Revoluci%C3%B3n_Mexicana",
+     "titulo": "Centenario de la Revolución Mexicana",
+     "tipo": "enciclopedia",
+     "fecha": "2026-01-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Se le conoce con el nombre de Centenario de la Revolución Mexicana al grupo de festividades que se realizaron en México "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:34.871Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:34.872Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "0afbb28d-9fb2-4fa6-b1ec-39bb2d29dc97",
+   "texto": "Y que se realizaron de forma paralela con los festejos del Bicentenario de la Independencia de México; en el año 2010.",
+   "tipo": "definicion",
+   "tema": "historia_mexico",
+   "entidades": [
+    "Centenario de la Revolución Mexicana"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Centenario_de_la_Revoluci%C3%B3n_Mexicana",
+     "titulo": "Centenario de la Revolución Mexicana",
+     "tipo": "enciclopedia",
+     "fecha": "2026-01-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Y que se realizaron de forma paralela con los festejos del Bicentenario de la Independencia de México; en el año 2010."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:34.871Z",
+   "revisada": "2026-12-14T23:07:35.497Z",
+   "caduca": "2036-12-11T23:07:34.872Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

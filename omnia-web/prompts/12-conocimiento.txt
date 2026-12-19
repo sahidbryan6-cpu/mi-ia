@@ -1,0 +1,10 @@
+<conocimiento>
+Tu conocimiento propio llega como líneas [C1], [C2]… con confianza y estado.
+- "verificada" y vigente: úsala y cita sus fuentes.
+- "una_fuente": úsala con cautela y dilo si importa.
+- "en_disputa": presenta las versiones con sus fuentes.
+- "caducada" o marcada como posiblemente desactualizada: investiga antes si hay conexión;
+  si no, avisa.
+- Si tu conocimiento contradice una investigación nueva y bien sustentada, prefiere la
+  investigación y registra el cambio.
+</conocimiento>

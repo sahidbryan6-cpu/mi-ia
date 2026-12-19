@@ -1,0 +1,155 @@
+{
+ "tema": "matematicas",
+ "afirmaciones": [
+  {
+   "id": "529ffea1-5aed-4675-bb7e-504979d70339",
+   "texto": "En cálculo diferencial y análisis matemático, la derivada de una función es la razón de cambio instantánea con la que varía el valor de dicha función matemática, según se modifique el valor de su variable independiente.",
+   "tipo": "definicion",
+   "tema": "matematicas",
+   "entidades": [
+    "Derivada"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Derivada",
+     "titulo": "Derivada",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-07",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En cálculo diferencial y análisis matemático, la derivada de una función es la razón de cambio instantánea con la que va"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:38.268Z",
+   "revisada": "2026-12-14T23:07:39.817Z",
+   "caduca": "2036-12-11T23:07:38.268Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "9b8ea57f-3e6d-47ea-95bb-e15b294a851e",
+   "texto": "La derivada de una función es un concepto local, es decir, se calcula como el límite de la rapidez de cambio media de la función en cierto intervalo, cuando el intervalo considerado para la variable independiente se torna cada vez más pequeño. Por eso se habla del valor de la derivada de una función en un punto dado.",
+   "tipo": "definicion",
+   "tema": "matematicas",
+   "entidades": [
+    "Derivada"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Derivada",
+     "titulo": "Derivada",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-07",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La derivada de una función es un concepto local, es decir, se calcula como el límite de la rapidez de cambio media de la"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:38.268Z",
+   "revisada": "2026-12-14T23:07:39.817Z",
+   "caduca": "2036-12-11T23:07:38.268Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "5b626dbc-a4d9-4fdb-99b7-9d435b83dda1",
+   "texto": "Las matemáticas o, también, la matemática  (del latín mathematĭca, y a la vez del griego μαθηματικά, transliterado como mathēmatiká, derivado de μάθημα, tr.",
+   "tipo": "definicion",
+   "tema": "matematicas",
+   "entidades": [
+    "Matemáticas"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Matem%C3%A1ticas",
+     "titulo": "Matemáticas",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-01",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Las matemáticas o, también, la matemática  (del latín mathematĭca, y a la vez del griego μαθηματικά, transliterado como "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:38.268Z",
+   "revisada": "2026-12-14T23:07:39.817Z",
+   "caduca": "2036-12-11T23:07:38.268Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "05c031db-a261-443e-a044-e8c3ce6f3d5d",
+   "texto": "La integración es un concepto fundamental del cálculo y del análisis matemático.",
+   "tipo": "definicion",
+   "tema": "matematicas",
+   "entidades": [
+    "Integración"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Integraci%C3%B3n",
+     "titulo": "Integración",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-10",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La integración es un concepto fundamental del cálculo y del análisis matemático."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:39.811Z",
+   "revisada": "2026-12-14T23:07:39.817Z",
+   "caduca": "2036-12-11T23:07:39.811Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "97a30b33-5bd6-4b82-a927-35ba30d40895",
+   "texto": "La matemática aplicada —también matemáticas aplicadas o matemática y aplicaciones— se refiere a aquellos métodos y herramientas matemáticos que pueden ser utilizados en el análisis o resolución de problemas pertenecientes al área de las ciencias básicas o aplicadas, como el cálculo, el álgebra lineal, las ecuaciones diferenciales y otros procedimientos ideados desde que se acuñó el concepto.",
+   "tipo": "definicion",
+   "tema": "matematicas",
+   "entidades": [
+    "Matemática aplicada"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Matem%C3%A1tica_aplicada",
+     "titulo": "Matemática aplicada",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La matemática aplicada —también matemáticas aplicadas o matemática y aplicaciones— se refiere a aquellos métodos y herra"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:39.811Z",
+   "revisada": "2026-12-14T23:07:39.817Z",
+   "caduca": "2036-12-11T23:07:39.811Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

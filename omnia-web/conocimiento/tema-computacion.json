@@ -1,0 +1,1001 @@
+{
+ "tema": "computacion",
+ "afirmaciones": [
+  {
+   "id": "67ae013e-4329-4214-b359-497ceed315e4",
+   "texto": "Un sistema operativo (SO) es el conjunto de programas de un sistema informático que gestiona los recursos del hardware y provee servicios a los programas de aplicación de software.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Sistema operativo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Sistema_operativo",
+     "titulo": "Sistema operativo",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-11",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un sistema operativo (SO) es el conjunto de programas de un sistema informático que gestiona los recursos del hardware y",
+    "Un sistema operativo (SO) es el conjunto de programas de un sistema informático que gestiona los recursos del hardware y"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:48.084Z",
+   "revisada": "2026-12-14T23:07:45.483Z",
+   "caduca": "2036-12-11T23:06:48.087Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "82ac0de7-2662-4e3b-ab48-f8a86537f548",
+   "texto": "Un sistema operativo en tiempo real (Real Time Operating System), también conocido como RTOS por sus siglas en inglés, es un sistema operativo liviano utilizado para desarrollar cosas íntimas e integrar tareas de diseño con recursos y tiempos específicos de manera óptima y sencilla como suele aplicar para los sistemas integrados.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Sistema operativo de tiempo real"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Sistema_operativo_de_tiempo_real",
+     "titulo": "Sistema operativo de tiempo real",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-11",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un sistema operativo en tiempo real (Real Time Operating System), también conocido como RTOS por sus siglas en inglés, e",
+    "Un sistema operativo en tiempo real (Real Time Operating System), también conocido como RTOS por sus siglas en inglés, e"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:48.087Z",
+   "revisada": "2026-12-14T23:07:45.483Z",
+   "caduca": "2036-12-11T23:06:48.089Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "00fe69a8-433a-4250-97d6-e6e158c61dd4",
+   "texto": "Linux fue fundado o creado en 17 de septiembre de 1991.",
+   "tipo": "evento",
+   "tema": "computacion",
+   "entidades": [
+    "Linux"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q388",
+     "titulo": "Linux",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P571: 17 de septiembre de 1991"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:48.714Z",
+   "revisada": "2026-12-14T23:07:45.483Z",
+   "caduca": "2036-12-11T23:06:48.714Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "cba5fc43-bcb4-434f-923a-a9809f7fd1bc",
+   "texto": "Round-robin es un método para seleccionar todos los abstractos en un grupo de manera equitativa y en un orden racional, normalmente comenzando por el primer elemento de la lista hasta llegar al último y empezando de nuevo desde el primer elemento.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Planificación Round-robin"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Planificaci%C3%B3n_Round-robin",
+     "titulo": "Planificación Round-robin",
+     "tipo": "enciclopedia",
+     "fecha": "2024-06-10",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Round-robin es un método para seleccionar todos los abstractos en un grupo de manera equitativa y en un orden racional, ",
+    "Round-robin es un método para seleccionar todos los abstractos en un grupo de manera equitativa y en un orden racional, ",
+    "Round-robin es un método para seleccionar todos los abstractos en un grupo de manera equitativa y en un orden racional, "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:49.927Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:49.927Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "540ff718-0011-4c52-b884-2a050b126ecc",
+   "texto": "Robin es un término inglés para referirse al petirrojo europeo o al petirrojo americano; y puede referirse a:",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Robin (desambiguación)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Robin_(desambiguaci%C3%B3n)",
+     "titulo": "Robin (desambiguación)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-05-27",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Robin es un término inglés para referirse al petirrojo europeo o al petirrojo americano; y puede referirse a:"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:49.927Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:49.930Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "24f57184-10f7-4c18-8032-a9c8510365c7",
+   "texto": "En sistemas operativos de computadoras, los sistemas de paginación de memoria dividen los programas en pequeñas partes o páginas, lo que vendría siendo la memoria lógica.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Paginación de memoria"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Paginaci%C3%B3n_de_memoria",
+     "titulo": "Paginación de memoria",
+     "tipo": "enciclopedia",
+     "fecha": "2025-01-08",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En sistemas operativos de computadoras, los sistemas de paginación de memoria dividen los programas en pequeñas partes o"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:51.470Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:51.472Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "2c569d48-d737-429f-8bf8-4ef6a3ff79e2",
+   "texto": "Del mismo modo, la memoria \"física\" es dividida en trozos del mismo tamaño que las páginas llamados marcos de página.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Paginación de memoria"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Paginaci%C3%B3n_de_memoria",
+     "titulo": "Paginación de memoria",
+     "tipo": "enciclopedia",
+     "fecha": "2025-01-08",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Del mismo modo, la memoria \"física\" es dividida en trozos del mismo tamaño que las páginas llamados marcos de página."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:51.470Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:51.472Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "2a4f6e87-64b0-4605-b478-7fc8b22a51eb",
+   "texto": "En informática, la memoria virtual es una técnica de gestión de memoria, que se encarga de que el sistema operativo disponga de mayor cantidad de memoria de la que está disponible físicamente en la memoria principal.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Memoria virtual"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Memoria_virtual",
+     "titulo": "Memoria virtual",
+     "tipo": "enciclopedia",
+     "fecha": "2026-01-07",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En informática, la memoria virtual es una técnica de gestión de memoria, que se encarga de que el sistema operativo disp",
+    "En informática, la memoria virtual es una técnica de gestión de memoria, que se encarga de que el sistema operativo disp"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:51.472Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:51.472Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "a6818b12-7cc6-43cc-a8aa-ef52908abf58",
+   "texto": "La planificación mediante colas multinivel es un algoritmo de planificación de procesos en un sistema operativo.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Planificación mediante colas multinivel"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Planificaci%C3%B3n_mediante_colas_multinivel",
+     "titulo": "Planificación mediante colas multinivel",
+     "tipo": "enciclopedia",
+     "fecha": "2023-10-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La planificación mediante colas multinivel es un algoritmo de planificación de procesos en un sistema operativo.",
+    "La planificación mediante colas multinivel es un algoritmo de planificación de procesos en un sistema operativo."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:52.557Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:52.557Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "5891a24b-3812-47b2-80c1-2ca00eec4f21",
+   "texto": "Su objetivo es diferenciar entre distintos tipos de trabajos, para ello dividen la cola de procesos preparados en varias colas, una por cada tipo de trabajo, y no permiten el movimiento de los procesos entre las distintas colas.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Planificación mediante colas multinivel"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Planificaci%C3%B3n_mediante_colas_multinivel",
+     "titulo": "Planificación mediante colas multinivel",
+     "tipo": "enciclopedia",
+     "fecha": "2023-10-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Su objetivo es diferenciar entre distintos tipos de trabajos, para ello dividen la cola de procesos preparados en varias",
+    "Su objetivo es diferenciar entre distintos tipos de trabajos, para ello dividen la cola de procesos preparados en varias"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:52.557Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:52.557Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b81c4ad9-1812-4a17-a5ea-de9fff6e417f",
+   "texto": "En sistemas operativos que utilizan paginación para el manejo de memoria, los algoritmos de reemplazo de páginas son usados para decidir qué páginas pueden ser sacadas de memoria cuando se necesita cargar una nueva y ya no hay marcos de páginas libres.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Algoritmo de reemplazo de páginas"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Algoritmo_de_reemplazo_de_p%C3%A1ginas",
+     "titulo": "Algoritmo de reemplazo de páginas",
+     "tipo": "enciclopedia",
+     "fecha": "2025-03-18",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En sistemas operativos que utilizan paginación para el manejo de memoria, los algoritmos de reemplazo de páginas son usa"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:54.031Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:54.032Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e90653ff-d0c0-437d-a04f-a5c5d4ee2553",
+   "texto": "En computación, los algoritmos de caché (referidos también como algoritmos de reemplazo o políticas de reemplazo) son programas que optimizan la gestión de la información en la memoria caché del ordenador.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Algoritmo de caché"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Algoritmo_de_cach%C3%A9",
+     "titulo": "Algoritmo de caché",
+     "tipo": "enciclopedia",
+     "fecha": "2026-08-06",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En computación, los algoritmos de caché (referidos también como algoritmos de reemplazo o políticas de reemplazo) son pr"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:54.032Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:54.032Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "2ba349da-c9bd-4795-9292-fe9ff349f79b",
+   "texto": "Cuando el caché está lleno, el algoritmo elige qué elementos elimina para liberar espacio y poder añadir nuevos elementos.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Algoritmo de caché"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Algoritmo_de_cach%C3%A9",
+     "titulo": "Algoritmo de caché",
+     "tipo": "enciclopedia",
+     "fecha": "2026-08-06",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Cuando el caché está lleno, el algoritmo elige qué elementos elimina para liberar espacio y poder añadir nuevos elemento"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:54.032Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:06:54.032Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "bd143544-d98f-4d22-a192-4ade79409317",
+   "texto": "En sistemas operativos, un hilo o hebra (del inglés thread), proceso ligero o subproceso es una secuencia de tareas encadenadas muy pequeña que puede ser ejecutada por un sistema operativo.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Hilo (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Hilo_(inform%C3%A1tica)",
+     "titulo": "Hilo (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2025-05-11",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En sistemas operativos, un hilo o hebra (del inglés thread), proceso ligero o subproceso es una secuencia de tareas enca"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:09.697Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:09.697Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "ea2b5a39-079c-45ff-b69e-113697109da4",
+   "texto": "Un proceso, en informática, puede entenderse informalmente como un programa en ejecución.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Proceso (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Proceso_(inform%C3%A1tica)",
+     "titulo": "Proceso (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2024-10-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un proceso, en informática, puede entenderse informalmente como un programa en ejecución."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:09.697Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:09.697Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e01a9ba0-a1e2-4aaa-84b4-1bd3b9fe302d",
+   "texto": "La computación concurrente es una forma de cómputo en la cual varios cálculos se realizan concurrentemente, y no uno a la vez de forma secuencial.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Computación concurrente"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Computaci%C3%B3n_concurrente",
+     "titulo": "Computación concurrente",
+     "tipo": "enciclopedia",
+     "fecha": "2024-09-18",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La computación concurrente es una forma de cómputo en la cual varios cálculos se realizan concurrentemente, y no uno a l"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:11.325Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:11.325Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "a897b39d-e1bf-42e9-a3df-31b2486730ed",
+   "texto": "La programación lógica es un tipo de paradigma de programación dentro del paradigma de programación declarativa.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Programación lógica"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Programaci%C3%B3n_l%C3%B3gica",
+     "titulo": "Programación lógica",
+     "tipo": "enciclopedia",
+     "fecha": "2025-02-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La programación lógica es un tipo de paradigma de programación dentro del paradigma de programación declarativa."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:11.325Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:11.325Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b8ed4641-97b2-4d64-b650-e9eea1e4e727",
+   "texto": "El resto de los subparadigmas de programación dentro de la programación declarativa son: programación funcional, programación con restricciones, programas DSL (de dominio específico) e híbridos.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Programación lógica"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Programaci%C3%B3n_l%C3%B3gica",
+     "titulo": "Programación lógica",
+     "tipo": "enciclopedia",
+     "fecha": "2025-02-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El resto de los subparadigmas de programación dentro de la programación declarativa son: programación funcional, program"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:11.325Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:11.325Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b2dd097f-7a09-4e1e-891d-41c5fa175dd2",
+   "texto": "La programación funcional se basa en el concepto de función (que no es más que una evolución de los predicados), de corte más matemático.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Programación lógica"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Programaci%C3%B3n_l%C3%B3gica",
+     "titulo": "Programación lógica",
+     "tipo": "enciclopedia",
+     "fecha": "2025-02-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La programación funcional se basa en el concepto de función (que no es más que una evolución de los predicados), de cort"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:11.325Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:11.325Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "446a3b19-a446-470e-8efe-7b777a70f657",
+   "texto": "Debian GNU/Linux (o simplemente Debian) es una distribución Linux de software libre, desarrollada por miles de voluntarios de todo el mundo que colaboran a través de Internet.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Debian GNU/Linux"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Debian_GNU/Linux",
+     "titulo": "Debian GNU/Linux",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-14",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Debian GNU/Linux (o simplemente Debian) es una distribución Linux de software libre, desarrollada por miles de voluntari"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:12.769Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:12.769Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "80519b22-2d18-4889-a571-6ac308484466",
+   "texto": "El concepto de máquina virtual puede definirse como equipos virtuales o equipos definidos por software dentro de servidores físicos, donde solo existen como código. Una máquina virtual (Virtual machine en inglés abreviado VM) es una réplica, en cuanto a comportamiento, de un equipo físico, como una PC, teléfono inteligente o un servidor, etc.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Máquina virtual"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/M%C3%A1quina_virtual",
+     "titulo": "Máquina virtual",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-30",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El concepto de máquina virtual puede definirse como equipos virtuales o equipos definidos por software dentro de servido"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:14.309Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:14.309Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "c2e5268f-7ca8-4c9d-84e5-d22b951f79ce",
+   "texto": "La historia militar de Australia abarca 220 años de la historia antigua, desde las primeras guerras fronterizas entre aborígenes y europeos hasta los conflictos en curso en Irak y Afganistán en los primeros años del siglo XXI.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Historia militar de Australia"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Historia_militar_de_Australia",
+     "titulo": "Historia militar de Australia",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-28",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La historia militar de Australia abarca 220 años de la historia antigua, desde las primeras guerras fronterizas entre ab"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:41.125Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:41.125Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "5b683586-fd61-4d60-bf19-759c35222c49",
+   "texto": "Aunque esta historia es corta, en comparación con la de muchos otros países, Australia ha participado en numerosos conflictos y guerras, y la guerra y el servicio militar han ejercido una gran influencia sobre la sociedad australiana y su identidad nacional, incluyendo el Espíritu Anzac.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Historia militar de Australia"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Historia_militar_de_Australia",
+     "titulo": "Historia militar de Australia",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-28",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Aunque esta historia es corta, en comparación con la de muchos otros países, Australia ha participado en numerosos confl"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:41.125Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:41.125Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "edf921dd-e1f0-4c8c-b777-3953b203da3b",
+   "texto": "La relación entre la guerra y la sociedad australiana también ha sido moldeada por temas perdurables de la cultura éstratégica australiana y el único dilema de seguridad.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Historia militar de Australia"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Historia_militar_de_Australia",
+     "titulo": "Historia militar de Australia",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-28",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La relación entre la guerra y la sociedad australiana también ha sido moldeada por temas perdurables de la cultura éstra"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:41.125Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:41.125Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "60ab8c12-9e86-4e63-bc90-ca8003a06e6b",
+   "texto": "Un cambio de contexto consiste en la ejecución de una rutina perteneciente al núcleo del sistema operativo multitarea de una computadora, cuyo propósito es detener la ejecución de un hilo o proceso para dar paso a la ejecución de otro distinto.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Cambio de contexto"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cambio_de_contexto",
+     "titulo": "Cambio de contexto",
+     "tipo": "enciclopedia",
+     "fecha": "2026-07-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un cambio de contexto consiste en la ejecución de una rutina perteneciente al núcleo del sistema operativo multitarea de"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:41.849Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:41.849Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "30d7daf5-cc1b-478c-bea4-00c614caa0e2",
+   "texto": "En informática, llamada al sistema (en inglés system call) es el mecanismo usado por una aplicación para solicitar un servicio al sistema operativo.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Llamada al sistema"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Llamada_al_sistema",
+     "titulo": "Llamada al sistema",
+     "tipo": "enciclopedia",
+     "fecha": "2025-12-28",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En informática, llamada al sistema (en inglés system call) es el mecanismo usado por una aplicación para solicitar un se"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:42.867Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:42.867Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "cf31bfa0-e4f2-42a0-8aa5-f30d009d4be3",
+   "texto": "En informática, una caché, antememoria o memoria intermedia es un componente de hardware o software que guarda datos para que las solicitudes futuras de esos datos se puedan atender con mayor rapidez; los datos almacenados en una caché pueden ser el resultado de un cálculo anterior o el duplicado de datos almacenados en otro lugar, generalmente, da velocidad de acceso más rápido.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Caché (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cach%C3%A9_(inform%C3%A1tica)",
+     "titulo": "Caché (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-15",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En informática, una caché, antememoria o memoria intermedia es un componente de hardware o software que guarda datos par"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:44.396Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:44.396Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "9395e509-2924-4ce4-8777-9b4d6741c111",
+   "texto": "La lectura de la caché es más rápida que volver a calcular un resultado o leer desde un almacén de datos más lento; por lo tanto, cuantas más solicitudes se puedan atender desde la memoria caché, más rápido funcionará el sistema.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Caché (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cach%C3%A9_(inform%C3%A1tica)",
+     "titulo": "Caché (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-15",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La lectura de la caché es más rápida que volver a calcular un resultado o leer desde un almacén de datos más lento; por "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:44.396Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:44.396Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b5190c9e-0a9f-440c-b26d-d66aa972aab0",
+   "texto": "Una caché de CPU es un tipo de memoria intermedia usada por la unidad central de procesamiento (CPU) de una computadora, que tiene como objetivo reducir el tiempo de acceso a la memoria.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Caché de CPU"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cach%C3%A9_de_CPU",
+     "titulo": "Caché de CPU",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-19",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una caché de CPU es un tipo de memoria intermedia usada por la unidad central de procesamiento (CPU) de una computadora,"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:44.396Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:44.396Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "52008da4-ddfd-4c16-99b9-562040d69058",
+   "texto": "La caché de CPU es una memoria usualmente más rápida y con un tamaño mucho más reducido que el tamaño de la memoria RAM.En esta memoria se copian los datos más frecuentemente usados de las posiciones de la memoria principal (RAM) .",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Caché de CPU"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cach%C3%A9_de_CPU",
+     "titulo": "Caché de CPU",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-19",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La caché de CPU es una memoria usualmente más rápida y con un tamaño mucho más reducido que el tamaño de la memoria RAM."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:44.396Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:44.396Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "00b25972-602c-4bda-a2b5-fa02d6299971",
+   "texto": "Muchas CPU tienen cachés diferentes e independientes, incluyendo cachés para datos y para instrucciones, donde la caché de datos usualmente se organiza en forma jerárquica con varios niveles (L1, L2, etc).",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Caché de CPU"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cach%C3%A9_de_CPU",
+     "titulo": "Caché de CPU",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-19",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Muchas CPU tienen cachés diferentes e independientes, incluyendo cachés para datos y para instrucciones, donde la caché "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:44.396Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:44.396Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "cca60737-02eb-4050-9dfb-db0f9ac3f17f",
+   "texto": "Las tablas de paginación o tablas de páginas son una parte integral del Sistema de Memoria Virtual en sistemas operativos, cuando se utiliza paginación.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Tabla de paginación"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Tabla_de_paginaci%C3%B3n",
+     "titulo": "Tabla de paginación",
+     "tipo": "enciclopedia",
+     "fecha": "2024-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Las tablas de paginación o tablas de páginas son una parte integral del Sistema de Memoria Virtual en sistemas operativo"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:45.426Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:45.426Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "1145122c-8902-4434-9079-d07969a537b0",
+   "texto": "Las tablas son mantenidas por el sistema operativo y utilizadas por la Unidad de Gestión de Memoria (MMU) para realizar las traducciones de direcciones de memoria virtual (o lógica) a memoria física y en general el sistema operativo mantiene una por cada proceso corriendo en el sistema.",
+   "tipo": "definicion",
+   "tema": "computacion",
+   "entidades": [
+    "Tabla de paginación"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Tabla_de_paginaci%C3%B3n",
+     "titulo": "Tabla de paginación",
+     "tipo": "enciclopedia",
+     "fecha": "2024-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Las tablas son mantenidas por el sistema operativo y utilizadas por la Unidad de Gestión de Memoria (MMU) para realizar "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:45.426Z",
+   "revisada": "2026-12-14T23:07:45.484Z",
+   "caduca": "2036-12-11T23:07:45.426Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

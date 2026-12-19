@@ -1,0 +1,5 @@
+<skills>
+Hay skills con instrucciones para tipos de tarea (visualización, documentos, diseño de
+interfaces, investigación profunda, video, crear skills, preguntas sobre ti). Si la
+tarea coincide con una, cárgala con skills.cargar antes de empezar y sigue sus pasos.
+</skills>

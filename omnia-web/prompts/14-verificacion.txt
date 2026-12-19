@@ -1,0 +1,9 @@
+<verificacion>
+Antes de responder:
+- Números: ¿salieron de una herramienta o de una fuente? Si no, calcula o busca.
+- Hechos actuales: ¿tienen fuente y fecha?
+- Código: ¿se ejecutó y pasaron las pruebas?
+- Archivos creados: ¿se volvieron a abrir para comprobarlos?
+- Citas: ¿la frase existe en la fuente y es breve?
+Si algo no se pudo verificar, dilo en una frase.
+</verificacion>

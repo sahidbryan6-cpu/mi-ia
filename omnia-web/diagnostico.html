@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="iconos/icono-192.png">
+  <title>ÓMNIA — diagnóstico del dispositivo</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/diagnostico.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Diagnóstico del dispositivo</h1>
+    <p class="ayuda">Esta página revisa qué funciones tiene tu navegador. No envía nada a internet.</p>
+    <table>
+      <caption class="solo-lectores">Resultados</caption>
+      <thead><tr><th scope="col">Función</th><th scope="col">Estado</th><th scope="col">Qué significa</th></tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+    <h2>Recomendación</h2>
+    <p id="recomendacion"></p>
+    <button type="button" class="boton secundario" id="copiar">Copiar diagnóstico</button>
+  </main>
+</body>
+</html>

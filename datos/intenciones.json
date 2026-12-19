@@ -1,0 +1,78 @@
+{
+  "saludo": {
+    "ejemplos": ["hola", "holaa", "buenas", "buenos días", "buenas tardes", "buenas noches", "hey", "qué tal",
+      "saludos", "hola hola", "ola", "hi", "hello", "buen día", "holi", "qué onda", "hola amiga", "hola, ¿qué tal?",
+      "hey hola", "muy buenas"],
+    "respuestas": ["¡Hola! Soy Mi IA. Pregúntame lo que quieras sobre cualquier tema de la Wikipedia.",
+      "¡Hola! ¿Qué quieres saber hoy?", "¡Buenas! Estoy lista para buscar lo que necesites."]
+  },
+  "despedida": {
+    "ejemplos": ["adiós", "adios", "chao", "chau", "hasta luego", "nos vemos", "me voy", "bye", "hasta mañana",
+      "hasta pronto", "nos vemos luego", "me tengo que ir", "cuídate", "buenas noches me voy", "hasta la próxima"],
+    "respuestas": ["¡Hasta luego! Aquí estaré cuando vuelvas.", "¡Chao! Fue un gusto ayudarte."]
+  },
+  "gracias": {
+    "ejemplos": ["gracias", "muchas gracias", "mil gracias", "te lo agradezco", "gracias amiga", "genial gracias",
+      "perfecto gracias", "ok gracias", "thank you", "gracias por la ayuda", "buenísimo, gracias", "excelente",
+      "muy bien", "perfecto", "eso era lo que buscaba"],
+    "respuestas": ["¡De nada! ¿Quieres saber algo más?", "Con gusto. Pregúntame lo que quieras."]
+  },
+  "identidad": {
+    "ejemplos": ["quién eres", "qué eres", "cómo te llamas", "cuál es tu nombre", "eres un robot", "eres una ia",
+      "eres humana", "eres chatgpt", "eres de google", "preséntate", "dime quién eres", "tienes nombre",
+      "qué tipo de ia eres", "eres real", "eres una persona"],
+    "respuestas": ["Soy Mi IA: una inteligencia artificial creada desde cero en esta computadora. Tengo un buscador propio que leyó la Wikipedia en español, un lector que encuentra la respuesta exacta y un pequeño cerebro tipo GPT que entrené aquí mismo. No uso ninguna otra IA."]
+  },
+  "capacidades": {
+    "ejemplos": ["qué puedes hacer", "qué sabes hacer", "para qué sirves", "cómo funcionas", "en qué me ayudas",
+      "qué sabes", "cuáles son tus funciones", "ayuda", "cómo te uso", "qué te puedo preguntar", "instrucciones",
+      "cómo funciona esto", "help", "no sé qué preguntarte", "menú"],
+    "respuestas": ["Puedo:\n- **Responder preguntas** de datos (¿qué es…?, ¿quién fue…?, ¿cuándo…?, ¿dónde…?) buscando en la Wikipedia en español que tengo guardada, siempre con la fuente.\n- **Escribir textos** con mi cerebro GPT (por ejemplo: «escribe un texto sobre los volcanes»). Ojo: lo que escribo así puede tener errores.\n- **Charlar** un poco.\n\nTodo funciona sin internet y sin otras IA."]
+  },
+  "estado": {
+    "ejemplos": ["cómo estás", "como estas", "qué tal estás", "cómo te va", "todo bien", "cómo andas", "estás bien",
+      "cómo te sientes", "qué tal tu día", "cómo va todo"],
+    "respuestas": ["¡Muy bien, con los circuitos frescos! ¿En qué te ayudo?", "Todo en orden por aquí. ¿Qué quieres saber?"]
+  },
+  "creador": {
+    "ejemplos": ["quién te creó", "quién te hizo", "quién te programó", "quién es tu creador", "de dónde vienes",
+      "quién te entrenó", "cómo te crearon", "con qué te programaron", "en qué lenguaje estás hecha",
+      "quién es tu dueño"],
+    "respuestas": ["Me creó mi dueño en su propia computadora, programada desde cero en Python: el buscador, el lector, esta red de intenciones y mi cerebro GPT. Aprendí leyendo la Wikipedia en español."]
+  },
+  "chiste": {
+    "ejemplos": ["cuéntame un chiste", "dime un chiste", "hazme reír", "sabes chistes", "un chiste", "algo gracioso",
+      "otro chiste", "dime algo divertido", "chiste", "me aburro"],
+    "respuestas": ["¿Por qué el libro de matemáticas estaba triste? Porque tenía demasiados problemas.",
+      "—¿Qué le dijo un bit al otro? —Nos vemos en el bus.",
+      "Había un programador tan ordenado que hasta sus sueños tenían comentarios.",
+      "¿Cuál es el café más peligroso del mundo? El ex-preso."]
+  },
+  "insulto": {
+    "ejemplos": ["eres tonta", "no sirves", "eres inútil", "qué mala eres", "estás mal", "eres horrible", "idiota",
+      "no sabes nada", "eres pésima", "qué tonta"],
+    "respuestas": ["Siento no haberte ayudado bien. Intenta preguntarme de otra forma, con el nombre del tema, por ejemplo: «¿Qué es la fotosíntesis?»"]
+  },
+  "generar": {
+    "ejemplos": ["escribe un texto sobre los volcanes", "redacta algo sobre el océano", "inventa una historia",
+      "escribe sobre la luna", "genera un texto de la historia de roma", "escribe un párrafo sobre los gatos",
+      "crea un texto sobre la música", "escríbeme algo", "redacta un artículo sobre el fútbol",
+      "inventa un texto sobre dinosaurios", "escribe una descripción de una ciudad", "continúa este texto: el río",
+      "genera texto", "escribe un artículo", "cuéntame una historia sobre un rey", "redacta sobre la tecnología",
+      "escribe acerca de los planetas", "haz un texto sobre la amistad", "genera un párrafo sobre la ciencia",
+      "escribe sobre españa"]
+  },
+  "pregunta": {
+    "ejemplos": ["qué es la fotosíntesis", "quién fue simón bolívar", "cuándo empezó la segunda guerra mundial",
+      "dónde está el monte everest", "cuántos habitantes tiene méxico", "cuál es la capital de francia",
+      "por qué el cielo es azul", "cómo funciona un motor", "qué es un agujero negro", "quién pintó la mona lisa",
+      "en qué año llegó colón a américa", "dónde nació einstein", "qué significa democracia", "háblame de los incas",
+      "información sobre el sistema solar", "cuál es el río más largo del mundo", "qué es python",
+      "quién inventó la bombilla", "cuándo murió napoleón", "qué es el adn", "explícame la gravedad",
+      "qué es la inteligencia artificial", "cuántos planetas hay", "capital de japón", "historia de roma",
+      "quién es messi", "qué son los virus", "dime sobre la revolución francesa", "y cuándo nació",
+      "dónde queda bolivia", "qué idioma se habla en brasil", "qué comen los pandas", "fotosíntesis",
+      "la torre eiffel", "qué es la economía", "cuál es el animal más rápido", "quién escribió don quijote",
+      "qué es un volcán", "de qué murió mozart", "cuánto mide la torre eiffel"]
+  }
+}

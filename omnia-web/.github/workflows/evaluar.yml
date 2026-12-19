@@ -1,0 +1,30 @@
+name: Evaluación
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Pruebas unitarias
+        run: node --test pruebas/*.test.mjs
+      - name: Banco automático v3
+        run: node scripts/evaluar.mjs
+      - name: Validar conocimiento público
+        run: node scripts/validar-conocimiento.mjs
+      - name: Revisar costos
+        run: node scripts/revisar-costos.mjs
+      - name: Pruebas de punta a punta (navegador)
+        run: |
+          npx -y -p @playwright/test@1.66.0 playwright install --with-deps chromium
+          npx -y -p @playwright/test@1.66.0 playwright test

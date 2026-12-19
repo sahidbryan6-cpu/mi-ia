@@ -1,0 +1,37 @@
+# Datos personales: NUNCA en este repositorio público
+.datos/
+datos_usuario/
+conversaciones/
+informes/
+personal.json
+memoria*.sqlite
+*.sqlite
+*.db
+config.json
+metricas.jsonl
+cuota*.json
+aprobados.jsonl
+*.caja
+caja.json
+llave.bin
+llave_*.bin
+*.llave
+.env
+.env.*
+*.pem
+*.key
+# Memoria privada de Claude Code y de Mi IA (versión 9)
+CLAUDE.local.md
+.claude/settings.local.json
+episodios.jsonl
+lecciones.json
+pendientes.json
+trabajo.json
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.previas/

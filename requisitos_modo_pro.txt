@@ -1,0 +1,31 @@
+# Obligatorio: ninguno (el núcleo usa solo la biblioteca estándar de Python 3.10+).
+# Para la versión 7 (llave, caja, oficina, estudio de diseño, editor de video) se recomienda instalar todo lo de abajo:
+#   pip install -r requisitos.txt
+cryptography      # la caja cifrada (AES-256-GCM) y la llave
+tzdata            # zonas horarias en Windows (la fecha y hora correctas en México)
+python-docx       # crear y leer Word (.docx)
+openpyxl          # crear y leer Excel (.xlsx)
+python-pptx       # crear PowerPoint (.pptx)
+pypdf             # leer PDF con texto
+pypdfium2         # convertir PDF escaneados a imagen (OCR y visión)
+Pillow==12.3.0    # imágenes, video y OCR (fijo: rembg exige Pillow < 13)
+numpy             # OCR (binarización)
+pytesseract       # OCR (además instala el programa Tesseract con el idioma Spanish)
+psutil            # diagnóstico de la PC y vigilante de RAM
+pandas            # análisis de datos
+matplotlib        # gráficas
+playwright==1.64.1  # ver páginas como una persona; 1.64.1 usa el Chromium 1248 ya instalado en esta PC
+pytest            # correr las pruebas
+# --- versión 7: estudio de diseño y editor de video ---
+cairocffi         # carteles, posts e historias con tipografía y contraste medido (diseno_2d)
+opencv-python     # seguir la cara al pasar un video a vertical (usa el modelo YuNet, 230 KB, se descarga una vez)
+faster-whisper    # transcribir en tu PC: subtítulos, muletillas y clips (el modelo se descarga la primera vez)
+piper-tts         # voz en off en español en tu PC (si no está, se usa la voz de Windows)
+# bpy             # opcional: Blender como módulo de Python (o instala Blender 4/5 desde blender.org; Mi IA lo encuentra)
+# Programas aparte (gratis): Ollama, LibreOffice (para revisar Word/Excel/PowerPoint y recalcular fórmulas),
+# Poppler (pdftoppm, para vistas previas), Tesseract, ffmpeg, Node.js (solo para probar la página), Tailscale,
+# Blender (renders 3D: winget install BlenderFoundation.Blender), OpenSCAD (piezas para impresión 3D:
+# winget install OpenSCAD.OpenSCAD).
+# Solo si vas a usar Gmail o Drive:
+# google-api-python-client
+# google-auth-oauthlib

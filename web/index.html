@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Mi IA</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%2363d6ff' stroke-width='2' stroke-dasharray='20 4'/><circle cx='16' cy='16' r='6' fill='%23e4f5ff'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="app.js"></script>
+  <script type="module" src="hud.js"></script>
+</head>
+<body>
+  <svg class="graticula" id="graticula" aria-hidden="true"></svg>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Conversaciones">
+      <h1 class="brand">
+        <svg class="emblema" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" class="e-borde" />
+          <circle cx="20" cy="20" r="14" class="e-escala" />
+          <path d="M20 6 A14 14 0 0 1 34 20" class="e-arco" />
+          <circle cx="20" cy="20" r="5.5" class="e-centro" />
+        </svg>
+        <span class="marca">Mi IA<small>Asistente personal local</small></span>
+      </h1>
+
+      <button class="btn primary nueva" id="nueva"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" /></svg>Nueva conversación</button>
+
+      <div class="rail-titulo"><span>Conversaciones</span><span class="contador" id="contador"></span></div>
+      <nav class="lista" id="lista"></nav>
+
+      <a class="enlace-omnia" href="/omnia/" title="IA propia en el navegador: investiga con fuentes, memoria cifrada y autoaprendizaje">
+        <span>ÓMNIA web</span><small>Investigación con fuentes en línea</small>
+      </a>
+
+      <details class="diagnostico" open>
+        <summary><span>Estado de los módulos</span><span class="resumen-estado" id="resumen-estado"></span></summary>
+        <div class="estado" id="estado" aria-live="polite"></div>
+      </details>
+    </aside>
+
+    <main class="main" id="main">
+      <header class="topbar">
+        <button class="btn icon" id="menu" aria-label="Menú">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h9" /></svg>
+        </button>
+        <div class="estado-ia" id="estado-ia" aria-live="polite">
+          <span class="led"></span>
+          <span class="estado-texto"><b id="hud-modo">En espera</b><small id="hud-detalle">Lista para tu siguiente instrucción</small></span>
+        </div>
+        <div class="instrumentos" id="instrumentos" aria-label="Lecturas de la computadora">
+          <div class="instrumento" id="i-ram" title="Memoria RAM en uso"><svg viewBox="0 0 36 36" class="dial"></svg><span><b>—</b><small>Memoria</small></span></div>
+          <div class="instrumento" id="i-cpu" title="Uso del procesador"><svg viewBox="0 0 36 36" class="dial"></svg><span><b>—</b><small>Procesador</small></span></div>
+          <div class="instrumento texto" id="i-modelo" title="Modelo cargado en la memoria"><span><b>—</b><small>Modelo en memoria</small></span></div>
+          <div class="instrumento texto" id="i-latencia" title="Cuánto tardó la última respuesta"><span><b>—</b><small>Última respuesta</small></span></div>
+        </div>
+        <time class="hud-reloj" id="hud-reloj"></time>
+      </header>
+
+      <section class="mensajes" id="mensajes" aria-live="polite"></section>
+
+      <form class="composer" id="form">
+        <div class="adjuntos" id="adjuntos" aria-label="Archivos adjuntos"></div>
+        <div class="fila">
+          <button class="btn icon clip" id="adjuntar" type="button" aria-label="Adjuntar archivo" title="Adjuntar imagen o documento">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13.5 6.5 7.8 12.2a1.6 1.6 0 0 0 2.3 2.3l6-6a3.2 3.2 0 0 0-4.6-4.6l-6.1 6.1a4.8 4.8 0 0 0 6.8 6.8l5.1-5.1" /></svg>
+          </button>
+          <input id="archivo" type="file" multiple hidden aria-label="Elegir archivos para adjuntar"
+                 accept=".png,.jpg,.jpeg,.webp,.gif,.bmp,.txt,.md,.py,.js,.ts,.html,.css,.json,.log,.xml,.yml,.yaml,.csv,.tsv,.pdf,.docx" />
+          <textarea id="entrada" rows="1" aria-label="Mensaje" placeholder="Escribe una instrucción para Mi IA"></textarea>
+          <button class="btn primary" id="enviar" type="submit">Enviar</button>
+        </div>
+        <p class="ayuda-teclas"><kbd>Enter</kbd> envía, <kbd>Shift</kbd>+<kbd>Enter</kbd> agrega una línea. Puedes arrastrar archivos a esta ventana.</p>
+      </form>
+      <div class="soltar" id="soltar">Suelta aquí tus archivos</div>
+    </main>
+
+    <aside class="visor" id="visor" aria-label="Visor" hidden>
+      <header class="visor-top">
+        <b id="visor-titulo">Visor</b>
+        <span class="visor-acciones" id="visor-acciones"></span>
+        <button class="btn icon" id="visor-cerrar" aria-label="Cerrar visor">✕</button>
+      </header>
+      <div class="visor-cuerpo" id="visor-cuerpo"></div>
+    </aside>
+  </div>
+
+  <dialog class="permiso" id="permiso" aria-labelledby="permiso-titulo" aria-describedby="permiso-detalle">
+    <h2 id="permiso-titulo">¿Autorizas esta acción?</h2>
+    <pre id="permiso-detalle" tabindex="0"></pre>
+    <p id="permiso-fila-si" hidden>
+      <label for="permiso-si">Esto no se puede deshacer. Escribe <b>SI</b> para autorizar:</label>
+      <input id="permiso-si" autocomplete="off" />
+    </p>
+    <div class="permiso-botones">
+      <button class="btn" id="permiso-negar" type="button">No autorizar</button>
+      <button class="btn primary" id="permiso-autorizar" type="button">Autorizar</button>
+    </div>
+  </dialog>
+</body>
+</html>

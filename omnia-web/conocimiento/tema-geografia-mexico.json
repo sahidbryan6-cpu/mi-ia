@@ -1,0 +1,182 @@
+{
+ "tema": "geografia_mexico",
+ "afirmaciones": [
+  {
+   "id": "d7658272-2864-4d6d-9081-4ecbb8e8067c",
+   "texto": "Hidalgo, oficialmente Estado Libre y Soberano de Hidalgo, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México. Su capital y ciudad más poblada es Pachuca de Soto.",
+   "tipo": "definicion",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Estado de Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Estado_de_Hidalgo",
+     "titulo": "Estado de Hidalgo",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-05",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Hidalgo, oficialmente Estado Libre y Soberano de Hidalgo, es uno de los treinta y un estados que, junto con la Ciudad de"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.504Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2036-12-11T23:07:31.504Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "79535ddc-f375-4ca5-ae46-412e77ede6f7",
+   "texto": "El Gobierno del estado de Hidalgo es la entidad encargada de conducir el ejercicio de gobierno del estado de Hidalgo, uno de los treinta y dos entidades federativas de México.",
+   "tipo": "definicion",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Gobierno de Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Gobierno_de_Hidalgo",
+     "titulo": "Gobierno de Hidalgo",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-04",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El Gobierno del estado de Hidalgo es la entidad encargada de conducir el ejercicio de gobierno del estado de Hidalgo, un"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.504Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2036-12-11T23:07:31.504Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "080a74cc-b258-40ef-ab0a-84dcc1529883",
+   "texto": "El 16 de enero de 1869, el Congreso de la Unión emitió el Decreto de Erección del Estado de Hidalgo, por el presidente Benito Juárez.",
+   "tipo": "definicion",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Gobierno de Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Gobierno_de_Hidalgo",
+     "titulo": "Gobierno de Hidalgo",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-04",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El 16 de enero de 1869, el Congreso de la Unión emitió el Decreto de Erección del Estado de Hidalgo, por el presidente B"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.504Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2036-12-11T23:07:31.504Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "6fab4d6d-5ee9-4577-970f-64f69b2b1409",
+   "texto": "Hidalgo fue fundado o creado en 1869.",
+   "tipo": "evento",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q80903",
+     "titulo": "Hidalgo",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P571: 1869"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.713Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2036-12-11T23:07:31.713Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "f960ce1a-eed2-4c91-9e2e-757414eadeb5",
+   "texto": "La población de Hidalgo es de 3082841 habitantes.",
+   "tipo": "cifra",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q80903",
+     "titulo": "Hidalgo",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P1082: 3082841"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.713Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2027-06-12T23:07:31.713Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "a40192b5-ea1b-4469-9f39-66ec84092b9e",
+   "texto": "La superficie de Hidalgo es de 20821.4.",
+   "tipo": "cifra",
+   "tema": "geografia_mexico",
+   "entidades": [
+    "Hidalgo"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q80903",
+     "titulo": "Hidalgo",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P2046: 20821.4"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:31.713Z",
+   "revisada": "2026-12-14T23:07:31.715Z",
+   "caduca": "2027-06-12T23:07:31.713Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "tema": "inteligencia_artificial",
+ "afirmaciones": [
+  {
+   "id": "841420b5-64fb-4c45-b50d-a21a1f327b6c",
+   "texto": "En el aprendizaje automático, una red neuronal artificial (abreviada ANN o NN) es un modelo dentro de los llamados sistemas conexionistas, inspirado en la estructura y función de las redes neuronales biológicas en los cerebros animales.",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Red neuronal artificial"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Red_neuronal_artificial",
+     "titulo": "Red neuronal artificial",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-09",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En el aprendizaje automático, una red neuronal artificial (abreviada ANN o NN) es un modelo dentro de los llamados siste"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:28.431Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:28.432Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e9898c20-ecf6-4a6b-b9a6-235cc763ed5a",
+   "texto": "Una ANN consta de unidades o nodos conectados llamados neuronas artificiales, que modelan vagamente las neuronas del cerebro.",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Red neuronal artificial"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Red_neuronal_artificial",
+     "titulo": "Red neuronal artificial",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-09",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una ANN consta de unidades o nodos conectados llamados neuronas artificiales, que modelan vagamente las neuronas del cer"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:28.431Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:28.432Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "42a7e3b8-1075-4086-aa32-8ff5cc02d543",
+   "texto": "Red neuronal (o red neural) puede referirse a:",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Red neuronal"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Red_neuronal",
+     "titulo": "Red neuronal",
+     "tipo": "enciclopedia",
+     "fecha": "2025-04-03",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Red neuronal (o red neural) puede referirse a:"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:28.432Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:28.432Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "1609a278-5509-4ba0-b1f6-ed975e7c1507",
+   "texto": "El aprendizaje automático (AA; del inglés machine learning, ML), también denominado aprendizaje de máquinas, es una rama de la inteligencia artificial y un campo de las ciencias de la computación dedicado al estudio de algoritmos y modelos que mejoran su desempeño en determinadas tareas a partir de datos y experiencia.",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Aprendizaje automático"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico",
+     "titulo": "Aprendizaje automático",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-15",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El aprendizaje automático (AA; del inglés machine learning, ML), también denominado aprendizaje de máquinas, es una rama"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:29.966Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:29.967Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "3f9164a4-ce7a-4c93-8c44-f3e8727b5a7c",
+   "texto": "En lugar de establecer manualmente todas las reglas necesarias para resolver un problema, estos métodos permiten estimar patrones, relaciones o estrategias mediante un proceso de aprendizaje.",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Aprendizaje automático"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico",
+     "titulo": "Aprendizaje automático",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-15",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En lugar de establecer manualmente todas las reglas necesarias para resolver un problema, estos métodos permiten estimar"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:29.966Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:29.967Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "745a372c-8ff5-42d4-933b-84c3c4638184",
+   "texto": "Un transformador es un modelo de aprendizaje profundo que usa el mecanismo de autoatención, en el que se le da un peso diferente a cada parte de la entrada.",
+   "tipo": "definicion",
+   "tema": "inteligencia_artificial",
+   "entidades": [
+    "Transformador (modelo de aprendizaje automático)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Transformador_(modelo_de_aprendizaje_autom%C3%A1tico)",
+     "titulo": "Transformador (modelo de aprendizaje automático)",
+     "tipo": "enciclopedia",
+     "fecha": "2025-06-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un transformador es un modelo de aprendizaje profundo que usa el mecanismo de autoatención, en el que se le da un peso d"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:29.967Z",
+   "revisada": "2026-12-14T23:07:29.971Z",
+   "caduca": "2036-12-11T23:07:29.967Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÓMNIA — IA propia en tu navegador</title>
+  <meta name="description" content="IA gratuita que funciona en tu dispositivo, investiga en fuentes abiertas y recuerda con privacidad.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; frame-src 'self'; connect-src 'self' https://*.wikipedia.org https://www.wikidata.org https://api.crossref.org https://api.openalex.org https://api.github.com https://api.stackexchange.com https://www.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/icono-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#principal" data-i18n="ui.saltar">Saltar al contenido</a>
+  <header class="barra">
+    <h1 class="marca">ÓMNIA</h1>
+    <p id="estado-global" class="estado" role="status" aria-live="polite" data-i18n="estado.preparando">Preparando…</p>
+  </header>
+
+  <nav class="navegacion" aria-label="Secciones" data-i18n-aria="ui.secciones">
+    <button type="button" data-seccion="chat" aria-current="page" data-i18n="nav.chat">Chat</button>
+    <button type="button" data-seccion="memoria" data-i18n="nav.memoria">Memoria</button>
+    <button type="button" data-seccion="conocimiento" data-i18n="nav.conocimiento">Conocimiento</button>
+    <button type="button" data-seccion="investigacion" data-i18n="nav.investigacion">Investigación</button>
+    <button type="button" data-seccion="estudio" data-i18n="nav.estudio">Estudio</button>
+    <button type="button" data-seccion="ajustes" data-i18n="nav.ajustes">Ajustes</button>
+  </nav>
+
+  <main id="principal">
+    <section id="seccion-chat" class="seccion" aria-labelledby="titulo-chat">
+      <h2 id="titulo-chat" class="solo-lectores" data-i18n="ui.conversacion">Conversación</h2>
+      <ol id="mensajes" class="mensajes" aria-live="polite" aria-relevant="additions"></ol>
+      <form id="formulario-chat" class="entrada" autocomplete="off">
+        <label for="texto" class="solo-lectores" data-i18n="ui.escribe_mensaje">Escribe tu mensaje</label>
+        <textarea id="texto" name="texto" rows="2" placeholder="Escribe aquí…" data-i18n-placeholder="chat.placeholder" required></textarea>
+        <div class="acciones">
+          <label class="boton secundario" for="adjuntos" data-i18n="chat.adjuntar">Adjuntar</label>
+          <input id="adjuntos" type="file" multiple hidden>
+          <button type="button" id="detener" class="boton secundario" hidden data-i18n="chat.detener">Detener</button>
+          <button type="submit" class="boton" data-i18n="chat.enviar">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="seccion-memoria" class="seccion" hidden aria-labelledby="titulo-memoria">
+      <h2 id="titulo-memoria" data-i18n="memoria.titulo">Tu memoria</h2>
+      <p class="ayuda" data-i18n="memoria.ayuda">Lo que ÓMNIA recuerda de ti. Se guarda en este dispositivo y, si activas la sincronización, cifrado en tu propio almacenamiento.</p>
+      <div class="controles">
+        <label><input type="checkbox" id="usar-memoria" checked> <span data-i18n="memoria.usar">Usar memoria</span></label>
+        <label><input type="checkbox" id="guardar-memoria" checked> <span data-i18n="memoria.guardar">Guardar recuerdos nuevos</span></label>
+        <button type="button" id="exportar-memoria" class="boton secundario" data-i18n="memoria.exportar">Exportar</button>
+        <button type="button" id="borrar-memoria" class="boton peligro" data-i18n="memoria.borrar_todo">Borrar todo</button>
+      </div>
+      <div id="lista-memoria"></div>
+      <div id="estado-sync" class="tarjeta"></div>
+    </section>
+
+    <section id="seccion-conocimiento" class="seccion" hidden aria-labelledby="titulo-conocimiento">
+      <h2 id="titulo-conocimiento" data-i18n="conocimiento.titulo">Lo que sé</h2>
+      <form id="buscar-conocimiento" role="search">
+        <label for="consulta-conocimiento" data-i18n="conocimiento.buscar">Buscar en mi conocimiento</label>
+        <input id="consulta-conocimiento" type="search">
+      </form>
+      <h3 data-i18n="conocimiento.hoy">Lo que aprendí hoy</h3>
+      <ul id="aprendido-hoy"></ul>
+      <h3 data-i18n="conocimiento.investigando">Estoy investigando</h3>
+      <ul id="cola-lagunas"></ul>
+    </section>
+
+    <section id="seccion-investigacion" class="seccion" hidden aria-labelledby="titulo-investigacion">
+      <h2 id="titulo-investigacion" data-i18n="nav.investigacion">Investigación</h2>
+      <div id="fuentes"></div>
+    </section>
+
+    <section id="seccion-estudio" class="seccion" hidden aria-labelledby="titulo-estudio">
+      <h2 id="titulo-estudio" data-i18n="nav.estudio">Estudio</h2>
+      <p class="ayuda" data-i18n="estudio.ayuda">Documentos, imágenes, audio, video y código, todo en tu dispositivo.</p>
+    </section>
+
+    <section id="seccion-ajustes" class="seccion" hidden aria-labelledby="titulo-ajustes">
+      <h2 id="titulo-ajustes" data-i18n="nav.ajustes">Ajustes</h2>
+      <div id="ajustes"></div>
+    </section>
+  </main>
+
+  <dialog id="bienvenida" aria-labelledby="titulo-bienvenida">
+    <h2 id="titulo-bienvenida" data-i18n="bienvenida.titulo">Bienvenido a ÓMNIA</h2>
+    <p data-i18n="bienvenida.local">ÓMNIA funciona en tu dispositivo. Lo que escribes no se envía a ningún servidor del proyecto.</p>
+    <p data-i18n="bienvenida.investigar">Para investigar, consulto fuentes abiertas en internet sin enviar tus datos personales.</p>
+    <p id="aviso-idioma" data-i18n="bienvenida.aviso_idioma" hidden></p>
+    <p id="info-dispositivo"></p>
+    <form method="dialog">
+      <button class="boton" value="empezar" data-i18n="bienvenida.empezar">Empezar</button>
+    </form>
+  </dialog>
+
+  <noscript>ÓMNIA necesita JavaScript para funcionar.</noscript>
+</body>
+</html>

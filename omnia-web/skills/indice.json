@@ -1,0 +1,313 @@
+{
+ "version": "3.0",
+ "skills": [
+  {
+   "nombre": "visualizacion",
+   "archivo": "visualizacion.md",
+   "descripcion": "Gráficas claras y accesibles",
+   "disparadores": [
+    "gráfica",
+    "grafica",
+    "gráfico",
+    "chart",
+    "visualiza"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "documentos-web",
+   "archivo": "documentos-web.md",
+   "descripcion": "Documentos, hojas y presentaciones en el navegador",
+   "disparadores": [
+    "word",
+    "excel",
+    "documento",
+    "presentación",
+    "presentacion",
+    "pdf",
+    "docx",
+    "xlsx",
+    "informe",
+    "reporte"
+   ],
+   "tipos": [
+    "archivo"
+   ]
+  },
+  {
+   "nombre": "diseno-de-interfaces",
+   "archivo": "diseno-de-interfaces.md",
+   "descripcion": "Páginas y pantallas accesibles con dirección visual propia",
+   "disparadores": [
+    "página",
+    "pagina",
+    "landing",
+    "interfaz",
+    "diseño",
+    "diseno",
+    "pantalla",
+    "sitio web",
+    "ui"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "investigacion-profunda-web",
+   "archivo": "investigacion-profunda-web.md",
+   "descripcion": "Investigación con varias fuentes, verificación cruzada y síntesis",
+   "disparadores": [
+    "investiga a fondo",
+    "reporte de investigación",
+    "reporte de investigacion",
+    "compara fuentes",
+    "investiga",
+    "estado del arte"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "video-procedural",
+   "archivo": "video-procedural.md",
+   "descripcion": "Videos con línea de tiempo, títulos, subtítulos y transiciones",
+   "disparadores": [
+    "video",
+    "vídeo",
+    "transición",
+    "transicion",
+    "subtítulos",
+    "subtitulos",
+    "animación de texto",
+    "clip"
+   ],
+   "tipos": [
+    "medios"
+   ]
+  },
+  {
+   "nombre": "crear-skill",
+   "archivo": "crear-skill.md",
+   "descripcion": "Crear una skill nueva del usuario",
+   "disparadores": [
+    "crea una skill",
+    "nueva skill",
+    "crear skill",
+    "enséñate a",
+    "ensenate a"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "omnia-sobre-si-misma",
+   "archivo": "omnia-sobre-si-misma.md",
+   "descripcion": "Responder sobre capacidades, límites y aprendizaje propios",
+   "disparadores": [
+    "qué eres",
+    "que eres",
+    "qué aprendiste",
+    "que aprendiste",
+    "consciente",
+    "conciencia",
+    "qué sabes hacer",
+    "que sabes hacer",
+    "quién te hizo"
+   ],
+   "tipos": [
+    "autoconocimiento"
+   ]
+  },
+  {
+   "nombre": "extension-web",
+   "archivo": "extension-web.md",
+   "descripcion": "Extensiones de navegador Manifest V3",
+   "disparadores": [
+    "extensión",
+    "extension",
+    "chrome",
+    "manifest v3",
+    "complemento del navegador"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "depuracion",
+   "archivo": "depuracion.md",
+   "descripcion": "Encontrar y corregir la causa raíz de un error",
+   "disparadores": [
+    "error",
+    "bug",
+    "falla",
+    "no funciona",
+    "excepción",
+    "excepcion",
+    "traceback",
+    "depura"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "pruebas-tdd",
+   "archivo": "pruebas-tdd.md",
+   "descripcion": "Programar guiado por pruebas: rojo, verde, refactorizar",
+   "disparadores": [
+    "prueba",
+    "pruebas",
+    "test",
+    "tdd",
+    "unit test",
+    "cobertura"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "revision-de-codigo",
+   "archivo": "revision-de-codigo.md",
+   "descripcion": "Revisión de código en cinco ejes",
+   "disparadores": [
+    "revisa mi código",
+    "revisa mi codigo",
+    "code review",
+    "revisión de código",
+    "revision de codigo",
+    "mejora este código",
+    "mejora este codigo"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "seguridad-web",
+   "archivo": "seguridad-web.md",
+   "descripcion": "Seguridad de aplicaciones web",
+   "disparadores": [
+    "seguridad",
+    "vulnerabilidad",
+    "xss",
+    "inyección sql",
+    "inyeccion sql",
+    "contraseña",
+    "login",
+    "autenticación",
+    "autenticacion",
+    "csrf"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "rendimiento-web",
+   "archivo": "rendimiento-web.md",
+   "descripcion": "Medir y mejorar la velocidad de páginas y programas",
+   "disparadores": [
+    "lento",
+    "rendimiento",
+    "optimiza",
+    "velocidad",
+    "carga lenta",
+    "performance"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "planificacion",
+   "archivo": "planificacion.md",
+   "descripcion": "Dividir un proyecto en tareas pequeñas y verificables",
+   "disparadores": [
+    "planea",
+    "plan de trabajo",
+    "organiza el proyecto",
+    "divide en tareas",
+    "por dónde empiezo",
+    "por donde empiezo"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "documentacion-tecnica",
+   "archivo": "documentacion-tecnica.md",
+   "descripcion": "README, guías y registros de decisiones",
+   "disparadores": [
+    "readme",
+    "documenta",
+    "documentación",
+    "documentacion",
+    "manual",
+    "adr"
+   ],
+   "tipos": [
+    "programacion"
+   ]
+  },
+  {
+   "nombre": "refinar-ideas",
+   "archivo": "refinar-ideas.md",
+   "descripcion": "Convertir una idea vaga en un concepto claro",
+   "disparadores": [
+    "tengo una idea",
+    "idea para",
+    "lluvia de ideas",
+    "ayúdame a pensar",
+    "ayudame a pensar",
+    "refina mi idea"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "arte-algoritmico",
+   "archivo": "arte-algoritmico.md",
+   "descripcion": "Arte generativo con código y semillas",
+   "disparadores": [
+    "arte generativo",
+    "arte algorítmico",
+    "arte algoritmico",
+    "fractal",
+    "patrón generativo",
+    "patron generativo",
+    "partículas",
+    "particulas"
+   ],
+   "tipos": [
+    "medios"
+   ]
+  },
+  {
+   "nombre": "animacion-web",
+   "archivo": "animacion-web.md",
+   "descripcion": "Animaciones de interfaz con propósito",
+   "disparadores": [
+    "anima",
+    "animación",
+    "animacion",
+    "transición css",
+    "transicion css",
+    "movimiento"
+   ],
+   "tipos": []
+  },
+  {
+   "nombre": "datos-y-tablas",
+   "archivo": "datos-y-tablas.md",
+   "descripcion": "Analizar tablas CSV y hojas de cálculo",
+   "disparadores": [
+    "csv",
+    "tabla",
+    "estadística",
+    "estadistica",
+    "promedio",
+    "analiza estos datos",
+    "hoja de cálculo",
+    "hoja de calculo"
+   ],
+   "tipos": [
+    "archivo"
+   ]
+  }
+ ]
+}

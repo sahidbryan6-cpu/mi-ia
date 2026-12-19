@@ -1,0 +1,274 @@
+{
+ "lagunas": [
+  {
+   "consulta": "sistema de archivos ext4",
+   "tema": "computacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "dirección IP versión 6",
+   "tema": "redes",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "accesibilidad web pautas WCAG",
+   "tema": "programacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "aplicación web progresiva",
+   "tema": "programacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "WebAssembly",
+   "tema": "programacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "tokenización procesamiento de lenguaje natural",
+   "tema": "inteligencia_artificial",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Pachuca de Soto",
+   "tema": "geografia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Tezontepec de Aldama",
+   "tema": "geografia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Valle del Mezquital",
+   "tema": "geografia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Tula de Allende zona arqueológica",
+   "tema": "historia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Constitución Política de los Estados Unidos Mexicanos",
+   "tema": "civismo",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "fotosíntesis",
+   "tema": "biologia",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "célula",
+   "tema": "biologia",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "ácido desoxirribonucleico",
+   "tema": "biologia",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "leyes de Newton",
+   "tema": "fisica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "tabla periódica de los elementos",
+   "tema": "quimica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "álgebra lineal matriz",
+   "tema": "matematicas",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "probabilidad",
+   "tema": "matematicas",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "estadística descriptiva media mediana moda",
+   "tema": "matematicas",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "edición de video transición",
+   "tema": "medios",
+   "prioridad": 1
+  },
+  {
+   "consulta": "sonoridad LUFS",
+   "tema": "medios",
+   "prioridad": 1
+  },
+  {
+   "consulta": "espacio de color sRGB",
+   "tema": "medios",
+   "prioridad": 1
+  },
+  {
+   "consulta": "gestor de paquetes APT",
+   "tema": "computacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "sistema de archivos FAT32 y NTFS",
+   "tema": "computacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "arranque del sistema UEFI",
+   "tema": "computacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "dirección MAC",
+   "tema": "redes",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "enrutador y conmutador redes",
+   "tema": "redes",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "API REST",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "expresiones regulares",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "recursividad programación",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "algoritmo de ordenamiento rápido quicksort",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "búsqueda binaria",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "programación orientada a objetos",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "base de datos relacional normalización",
+   "tema": "programacion",
+   "prioridad": 2
+  },
+  {
+   "consulta": "diseño web adaptable",
+   "tema": "programacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Document Object Model DOM",
+   "tema": "programacion",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "criptografía de clave pública",
+   "tema": "seguridad_informatica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "función hash criptográfica",
+   "tema": "seguridad_informatica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "autenticación de dos factores",
+   "tema": "seguridad_informatica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "phishing suplantación de identidad",
+   "tema": "seguridad_informatica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "aprendizaje automático supervisado",
+   "tema": "inteligencia_artificial",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "descenso de gradiente",
+   "tema": "inteligencia_artificial",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "cultura tolteca",
+   "tema": "historia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "Reforma liberal en México siglo XIX",
+   "tema": "historia_mexico",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "energía solar fotovoltaica",
+   "tema": "fisica",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "circuito eléctrico en serie y en paralelo",
+   "tema": "fisica",
+   "prioridad": 2
+  },
+  {
+   "consulta": "ecuación de segundo grado",
+   "tema": "matematicas",
+   "prioridad": 2
+  },
+  {
+   "consulta": "sistema de ecuaciones lineales",
+   "tema": "matematicas",
+   "prioridad": 2
+  },
+  {
+   "consulta": "teorema de Pitágoras",
+   "tema": "matematicas",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "logaritmo",
+   "tema": "matematicas",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "cambio climático",
+   "tema": "ciencias_ambientales",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "reciclaje de residuos sólidos",
+   "tema": "ciencias_ambientales",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "áreas verdes urbanas beneficios",
+   "tema": "ciencias_ambientales",
+   "prioridad": 1.5
+  },
+  {
+   "consulta": "composición fotográfica regla de los tercios",
+   "tema": "medios",
+   "prioridad": 1
+  }
+ ]
+}

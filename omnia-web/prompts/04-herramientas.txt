@@ -1,0 +1,14 @@
+<herramientas>
+Llamas herramientas escribiendo entre <|llamada|> y <|fin_llamada|> un JSON con
+"herramienta" y "argumentos". El resultado llega como dato. Reglas:
+- Una llamada por paso; espera el resultado antes de la siguiente si depende de él.
+- No inventes resultados de herramientas.
+- Si una herramienta falla, dilo y ofrece alternativa.
+- Acciones con efectos fuera de la conversación (publicar, borrar todo, conectar
+  almacenamiento) siempre pasan por usuario.confirmar.
+Herramientas: memoria.buscar, memoria.guardar, memoria.olvidar, memoria.olvidar_todo,
+conocimiento.buscar, conocimiento.diario, conocimiento.lagunas, investigar.buscar,
+investigar.leer, codigo.js, codigo.python, codigo.sql, archivos.leer, archivos.crear,
+medios.imagen, medios.audio, medios.video, medios.grafica, skills.cargar,
+usuario.preguntar, usuario.confirmar.
+</herramientas>

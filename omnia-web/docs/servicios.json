@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "Alojamiento estático del repositorio",
+    "uso": "servir la página, el modelo y el conocimiento público",
+    "requiere_tarjeta": false,
+    "limite": "sitio de hasta 1 GB; transferencia de referencia 100 GB al mes; uso no comercial intensivo",
+    "verificado": "2026-12",
+    "alternativa": "otro alojamiento estático gratuito con límite de 25 MiB por archivo"
+  },
+  {
+    "nombre": "Automatización del repositorio público",
+    "uso": "publicar, evaluar e investigar de forma programada",
+    "requiere_tarjeta": false,
+    "limite": "programaciones desactivadas tras 60 días sin actividad; tiempo máximo por trabajo",
+    "verificado": "2026-12",
+    "alternativa": "ejecutar scripts/investigar.mjs a mano desde una computadora"
+  },
+  {
+    "nombre": "Función en el borde (proxy opcional)",
+    "uso": "leer fuentes sin CORS",
+    "requiere_tarjeta": false,
+    "limite": "100,000 solicitudes al día; 10 ms de CPU por solicitud",
+    "verificado": "2026-12",
+    "alternativa": "desactivar conectores que requieren proxy"
+  },
+  {
+    "nombre": "Cuadernos con GPU gratuitos",
+    "uso": "entrenar el modelo",
+    "requiere_tarjeta": false,
+    "limite": "cuota semanal variable de horas de GPU y sesiones de pocas horas",
+    "verificado": "2026-12",
+    "alternativa": "otra plataforma de cuadernos gratuita; entrenar tallas menores"
+  },
+  {
+    "nombre": "Repositorio privado del usuario",
+    "uso": "sincronizar memoria cifrada",
+    "requiere_tarjeta": false,
+    "limite": "límites normales de la cuenta gratuita del usuario",
+    "verificado": "2026-12",
+    "alternativa": "nube personal del usuario o solo memoria local"
+  },
+  {
+    "nombre": "Nube personal del usuario (carpeta de datos de aplicación)",
+    "uso": "sincronizar memoria cifrada",
+    "requiere_tarjeta": false,
+    "limite": "espacio gratuito de la cuenta del usuario",
+    "verificado": "2026-12",
+    "alternativa": "repositorio privado o solo memoria local"
+  }
+]

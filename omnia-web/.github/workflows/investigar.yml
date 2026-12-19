@@ -1,0 +1,53 @@
+name: Investigación programada
+
+on:
+  schedule:
+    - cron: "17 6,18 * * *"
+  workflow_dispatch:
+    inputs:
+      max_lagunas:
+        description: "Máximo de lagunas a investigar"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: investigacion
+  cancel-in-progress: false
+
+jobs:
+  investigar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Investigar lagunas públicas
+        env:
+          OMNIA_CORREO_CONTACTO: ${{ secrets.OMNIA_CORREO_CONTACTO }}
+          OMNIA_CLAVE_CATALOGO: ${{ secrets.OMNIA_CLAVE_CATALOGO }}
+          OMNIA_MAX_LAGUNAS: ${{ github.event.inputs.max_lagunas || '10' }}
+        run: node scripts/investigar.mjs
+
+      - name: Validar el conocimiento generado
+        run: node scripts/validar-conocimiento.mjs
+
+      - name: Publicar si hubo cambios
+        run: |
+          if [ -n "$(git status --porcelain conocimiento/)" ]; then
+            git config user.name "omnia-investigacion"
+            git config user.email "omnia-investigacion@users.noreply.github.com"
+            git add conocimiento/
+            git commit -m "Conocimiento: investigación programada $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          else
+            echo "Sin cambios"
+          fi

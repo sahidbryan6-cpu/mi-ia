@@ -1,0 +1,7 @@
+name = "omnia-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ORIGEN_PERMITIDO = "https://TU-USUARIO.github.io"
+DOMINIOS_PERMITIDOS = "export.arxiv.org"

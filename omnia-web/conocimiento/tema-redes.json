@@ -1,0 +1,276 @@
+{
+ "tema": "redes",
+ "afirmaciones": [
+  {
+   "id": "14f0617b-8b92-4aec-bc39-3807ca223918",
+   "texto": "El protocolo seguro de transferencia de hipertexto (en inglés: Hypertext Transfer Protocol Secure o https) es un protocolo de aplicación basado en el protocolo http, destinado a la transferencia segura de datos de hipertexto, es decir, es la versión segura de http.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Protocolo seguro de transferencia de hipertexto"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Protocolo_seguro_de_transferencia_de_hipertexto",
+     "titulo": "Protocolo seguro de transferencia de hipertexto",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El protocolo seguro de transferencia de hipertexto (en inglés: Hypertext Transfer Protocol Secure o https) es un protoco",
+    "El protocolo seguro de transferencia de hipertexto (en inglés: Hypertext Transfer Protocol Secure o https) es un protoco"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:56.581Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:06:56.582Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e12a6935-d1a0-46aa-ae51-b7688c083363",
+   "texto": "El protocolo de transferencia de hipertexto (en inglés: Hypertext Transfer Protocol, abreviado HTTP) es el protocolo de comunicación que permite las  transferencias de información  a través de archivos (XML, HTML…) en la World Wide Web.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Protocolo de transferencia de hipertexto"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto",
+     "titulo": "Protocolo de transferencia de hipertexto",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-21",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El protocolo de transferencia de hipertexto (en inglés: Hypertext Transfer Protocol, abreviado HTTP) es el protocolo de "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:56.582Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:06:56.583Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "3584af26-b55b-4635-b978-f72ac54038b3",
+   "texto": "El Protocolo de control de transmisión, también conocido como TCP (del inglés Transmission Control Protocol), es uno de los protocolos fundamentales de Internet.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Protocolo de control de transmisión"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Protocolo_de_control_de_transmisi%C3%B3n",
+     "titulo": "Protocolo de control de transmisión",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-08",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El Protocolo de control de transmisión, también conocido como TCP (del inglés Transmission Control Protocol), es uno de "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:15.832Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:15.832Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "8d3886cd-5c0b-40dd-8a88-d9be6ea4550b",
+   "texto": "La familia de protocolos de internet o pila de protocolos de Internet es un conjunto constituido por los protocolos de comunicación que componen la arquitectura de internet, y que permiten la comunicación efectiva en la transmisión de datos entre computadoras.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Familia de protocolos de internet"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Familia_de_protocolos_de_internet",
+     "titulo": "Familia de protocolos de internet",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-17",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La familia de protocolos de internet o pila de protocolos de Internet es un conjunto constituido por los protocolos de c"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:15.832Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:15.832Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "4e8b9653-ec9c-4fdc-b822-faa08a6d2539",
+   "texto": "El sistema de nombres de dominio (Domain Name System o DNS, por sus siglas en inglés) es un sistema de nomenclatura jerárquico descentralizado para dispositivos conectados a redes IP como Internet o una red privada.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Sistema de nombres de dominio"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_nombres_de_dominio",
+     "titulo": "Sistema de nombres de dominio",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-16",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El sistema de nombres de dominio (Domain Name System o DNS, por sus siglas en inglés) es un sistema de nomenclatura jerá"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:17.369Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:17.369Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "93a0cf1e-8746-4c40-983b-0db090465be0",
+   "texto": "Su función más importante es la resolución de nombres, «traducir» nombres inteligibles para las personas en identificadores binarios asociados con los equipos conectados a la red con el propósito de poder localizar y direccionar estos equipos mundialmente.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Sistema de nombres de dominio"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_nombres_de_dominio",
+     "titulo": "Sistema de nombres de dominio",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-16",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Su función más importante es la resolución de nombres, «traducir» nombres inteligibles para las personas en identificado"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:17.369Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:17.369Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "829f783e-670e-4a7b-814a-7438daa3634d",
+   "texto": "Un dominio de internet es un nombre único que identifica a una subárea de Internet.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Dominio de internet"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Dominio_de_internet",
+     "titulo": "Dominio de internet",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un dominio de internet es un nombre único que identifica a una subárea de Internet."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:17.369Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:17.369Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "5bf0298b-6ed1-4630-a544-d96f98874161",
+   "texto": "El modelo TCP/IP es una explicación de protocolos de red creado por Vinton Cerf y Robert E.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Modelo TCP/IP"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Modelo_TCP/IP",
+     "titulo": "Modelo TCP/IP",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-26",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "El modelo TCP/IP es una explicación de protocolos de red creado por Vinton Cerf y Robert E."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:46.961Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:46.961Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b4b26cb0-6498-4182-b0bc-e8b1a3f0157c",
+   "texto": "Seguridad de la capa de transporte (en inglés: Transport Layer Security, TLS) y su antecesor Secure Sockets Layer (SSL; en español capa de puertos seguros) son protocolos criptográficos, que proporcionan comunicaciones seguras por una red, comúnmente Internet.",
+   "tipo": "definicion",
+   "tema": "redes",
+   "entidades": [
+    "Seguridad de la capa de transporte"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Seguridad_de_la_capa_de_transporte",
+     "titulo": "Seguridad de la capa de transporte",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-12",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Seguridad de la capa de transporte (en inglés: Transport Layer Security, TLS) y su antecesor Secure Sockets Layer (SSL; "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:47.987Z",
+   "revisada": "2026-12-14T23:07:47.996Z",
+   "caduca": "2036-12-11T23:07:47.987Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

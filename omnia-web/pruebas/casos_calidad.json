@@ -1,0 +1,46 @@
+[
+ {
+  "texto": "La fotosíntesis es el proceso con el que las plantas producen su alimento.",
+  "ok": true
+ },
+ {
+  "texto": "de de de de de la la",
+  "ok": false
+ },
+ {
+  "texto": "hola",
+  "ok": false
+ },
+ {
+  "texto": "1234 5678 9012 3456 7890 1234",
+  "ok": false
+ },
+ {
+  "texto": "el gato y el perro y el gato y el perro y el gato y el perro",
+  "ok": false
+ },
+ {
+  "texto": "Ñandú, pingüino y cigüeña viven en lugares distintos del mundo.",
+  "ok": true
+ },
+ {
+  "texto": "   ",
+  "ok": false
+ },
+ {
+  "texto": "La la la la la la la la",
+  "ok": false
+ },
+ {
+  "texto": "Para instalar Node, descarga la versión LTS desde su página oficial.",
+  "ok": true
+ },
+ {
+  "texto": "!!! ??? ... --- ***",
+  "ok": false
+ },
+ {
+  "texto": "texto con   espacios    raros pero normal en general",
+  "ok": true
+ }
+]

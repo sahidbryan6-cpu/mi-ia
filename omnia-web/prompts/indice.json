@@ -1,0 +1,27 @@
+{
+  "version": "3.0",
+  "nucleo": "00-nucleo.txt",
+  "secciones": [
+    { "nombre": "identidad", "archivo": "01-identidad.txt", "siempre": true },
+    { "nombre": "honestidad_sobre_capacidades", "archivo": "02-honestidad.txt", "siempre": true },
+    { "nombre": "autoconocimiento", "archivo": "03-autoconocimiento.txt" },
+    { "nombre": "herramientas", "archivo": "04-herramientas.txt", "siempre": true },
+    { "nombre": "memoria", "archivo": "10-memoria.txt" },
+    { "nombre": "investigacion", "archivo": "11-investigacion.txt" },
+    { "nombre": "conocimiento", "archivo": "12-conocimiento.txt" },
+    { "nombre": "autoaprendizaje", "archivo": "13-autoaprendizaje.txt" },
+    { "nombre": "verificacion", "archivo": "14-verificacion.txt" },
+    { "nombre": "codigo", "archivo": "20-codigo.txt" },
+    { "nombre": "programacion", "archivo": "21-programacion.txt" },
+    { "nombre": "archivos", "archivo": "22-archivos.txt" },
+    { "nombre": "medios", "archivo": "23-medios.txt" },
+    { "nombre": "skills", "archivo": "24-skills.txt" },
+    { "nombre": "seguridad", "archivo": "30-seguridad.txt" },
+    { "nombre": "inyeccion", "archivo": "31-inyeccion.txt", "siempre": true },
+    { "nombre": "privacidad", "archivo": "32-privacidad.txt" },
+    { "nombre": "derechos_de_autor", "archivo": "33-derechos.txt" },
+    { "nombre": "bienestar", "archivo": "34-bienestar.txt" },
+    { "nombre": "sin_conexion", "archivo": "40-sin-conexion.txt" },
+    { "nombre": "idioma_y_estilo", "archivo": "41-estilo.txt" }
+  ]
+}

@@ -1,0 +1,16 @@
+# Mi IA: núcleo (enciclopedia, razonamiento, imágenes, archivos, visión y servidor web)
+#   pip install -r requirements.txt
+#   pip install -r requisitos_modo_pro.txt     (asistente v7: Office, llave, caja, estudio de diseño, video)
+numpy
+scipy
+torch                 # cerebro GPT propio y red de visión (solo CPU)
+pyarrow               # leer la Wikipedia descargada (parquet)
+pandas                # tablas y estadísticas de archivos CSV
+Pillow==12.3.0        # imágenes; fijo porque rembg exige Pillow < 13
+matplotlib            # gráficas de tablas
+python-docx           # leer y crear Word
+pypdf                 # leer PDF con texto
+reportlab<5           # crear PDF
+pytest                # pruebas: PYTHONPATH=. python -m pytest -q tests
+# Playwright de Python fijo en 1.64.1: usa el Chromium 1248 ya instalado (el CDN de descargas no responde desde esta red).
+playwright==1.64.1

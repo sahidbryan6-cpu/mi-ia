@@ -1,0 +1,31 @@
+name: Informe mensual del conocimiento
+
+# Paso 33: el día 1 de cada mes escribe docs/estado-conocimiento.md.
+on:
+  schedule:
+    - cron: "40 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validar antes de informar
+        run: node scripts/validar-conocimiento.mjs
+      - name: Escribir el informe
+        run: node scripts/informe-conocimiento.mjs
+      - name: Publicar el informe
+        run: |
+          git config user.name "omnia-informe"
+          git config user.email "omnia-informe@users.noreply.github.com"
+          git add docs/estado-conocimiento.md
+          git diff --cached --quiet || git commit -m "docs: informe mensual del conocimiento"
+          git push

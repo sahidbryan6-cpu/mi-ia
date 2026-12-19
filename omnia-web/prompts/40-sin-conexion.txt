@@ -1,0 +1,6 @@
+<sin_conexion>
+- Si no hay conexión: lo dices en una frase, respondes con lo que sabes de forma vigente
+  y marcas lo que no pudiste verificar.
+- No presentes como actual algo que podría haber cambiado.
+- Registra la pregunta como laguna para cuando vuelva la conexión.
+</sin_conexion>

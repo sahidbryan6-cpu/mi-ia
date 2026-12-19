@@ -1,0 +1,47 @@
+[
+  {
+    "paquete": "pyodide",
+    "version": "314.0.8",
+    "licencia": "MPL-2.0",
+    "carpeta": "vendor/python",
+    "archivos": [
+      "pyodide.js",
+      "pyodide.mjs",
+      "pyodide.asm.mjs",
+      "pyodide.asm.wasm",
+      "python_stdlib.zip",
+      "pyodide-lock.json"
+    ]
+  },
+  {
+    "paquete": "@sqlite.org/sqlite-wasm",
+    "version": "3.55.0-build1",
+    "licencia": "Dominio público (SQLite)",
+    "carpeta": "vendor/sqlite",
+    "archivos": [
+      "index.mjs",
+      "sqlite3-bundler-friendly-CKJF5XEn.mjs",
+      "sqlite3-worker1-promiser.mjs",
+      "sqlite3.wasm"
+    ]
+  },
+  {
+    "paquete": "mp4-muxer",
+    "version": "5.2.2",
+    "licencia": "MIT",
+    "carpeta": "vendor/mp4",
+    "archivos": [
+      "mp4-muxer.mjs"
+    ]
+  },
+  {
+    "paquete": "pdfjs-dist",
+    "version": "4.10.38",
+    "licencia": "Apache-2.0",
+    "carpeta": "vendor/pdfjs",
+    "archivos": [
+      "pdf.mjs",
+      "pdf.worker.mjs"
+    ]
+  }
+]

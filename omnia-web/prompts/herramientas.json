@@ -1,0 +1,145 @@
+{
+  "version": "3.0",
+  "herramientas": [
+    {
+      "nombre": "memoria.buscar",
+      "descripcion": "Busca en la memoria del usuario.",
+      "argumentos": { "consulta": { "tipo": "texto", "requerido": true }, "limite": { "tipo": "entero", "defecto": 6, "maximo": 20 } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "memoria.guardar",
+      "descripcion": "Guarda un dato estable que el usuario dijo o pidió recordar.",
+      "argumentos": {
+        "ruta": { "tipo": "texto", "requerido": true, "patron": "^/(perfil|preferencias|temas/[a-z0-9-]+|areas/[a-z0-9-]+|personas/[a-z0-9-]+|marcas/[a-z0-9-]+|sesiones/[a-z0-9-]+)$" },
+        "texto": { "tipo": "texto", "requerido": true, "maximo": 2000 }
+      },
+      "efectos": "escribe en la memoria local; se sincroniza cifrado si está activo",
+      "filtros": "revisarRecuerdo"
+    },
+    {
+      "nombre": "memoria.olvidar",
+      "descripcion": "Olvida una línea de memoria por id.",
+      "argumentos": { "id": { "tipo": "texto", "requerido": true } },
+      "efectos": "lápida local y remota"
+    },
+    {
+      "nombre": "memoria.olvidar_todo",
+      "descripcion": "Borra toda la memoria del usuario.",
+      "argumentos": {},
+      "efectos": "irreversible",
+      "requiere_confirmacion": true
+    },
+    {
+      "nombre": "conocimiento.buscar",
+      "descripcion": "Recupera afirmaciones del conocimiento propio.",
+      "argumentos": { "consulta": { "tipo": "texto", "requerido": true }, "limite": { "tipo": "entero", "defecto": 8 } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "conocimiento.diario",
+      "descripcion": "Devuelve lo aprendido recientemente.",
+      "argumentos": { "limite": { "tipo": "entero", "defecto": 10 }, "dias": { "tipo": "entero", "defecto": 1 } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "conocimiento.lagunas",
+      "descripcion": "Devuelve los temas pendientes de investigar.",
+      "argumentos": { "limite": { "tipo": "entero", "defecto": 10 } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "investigar.buscar",
+      "descripcion": "Consulta fuentes abiertas y devuelve evidencia con fuente y licencia.",
+      "argumentos": {
+        "consulta": { "tipo": "texto", "requerido": true },
+        "tipo": { "tipo": "opcion", "opciones": ["general", "ciencia", "programacion", "dato_estructurado", "actualidad"] },
+        "fuentes": { "tipo": "lista", "elementos": "texto" },
+        "idioma": { "tipo": "texto", "defecto": "es" }
+      },
+      "efectos": "peticiones de lectura a fuentes abiertas, consulta redactada"
+    },
+    {
+      "nombre": "investigar.leer",
+      "descripcion": "Lee una página pública indicada por el usuario.",
+      "argumentos": { "url": { "tipo": "texto", "requerido": true, "patron": "^https://" } },
+      "efectos": "lectura vía proxy opcional"
+    },
+    {
+      "nombre": "codigo.js",
+      "descripcion": "Ejecuta JavaScript aislado y devuelve valor y salida.",
+      "argumentos": { "codigo": { "tipo": "texto", "requerido": true }, "tiempo_maximo_ms": { "tipo": "entero", "defecto": 5000, "maximo": 30000 } },
+      "efectos": "ninguno fuera del entorno aislado"
+    },
+    {
+      "nombre": "codigo.python",
+      "descripcion": "Ejecuta Python en WebAssembly.",
+      "argumentos": { "codigo": { "tipo": "texto", "requerido": true }, "paquetes": { "tipo": "lista", "elementos": "texto" } },
+      "efectos": "ninguno fuera del entorno aislado"
+    },
+    {
+      "nombre": "codigo.sql",
+      "descripcion": "Ejecuta SQL sobre tablas cargadas desde archivos del usuario.",
+      "argumentos": { "consulta": { "tipo": "texto", "requerido": true }, "tablas": { "tipo": "lista", "elementos": "texto" } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "archivos.leer",
+      "descripcion": "Lee un archivo adjunto y devuelve su contenido o un resumen estructural.",
+      "argumentos": { "nombre": { "tipo": "texto", "requerido": true }, "parte": { "tipo": "entero" } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "archivos.crear",
+      "descripcion": "Crea un archivo descargable.",
+      "argumentos": {
+        "formato": { "tipo": "opcion", "opciones": ["md", "txt", "csv", "json", "docx", "xlsx", "html", "png", "wav", "mp4"], "requerido": true },
+        "nombre": { "tipo": "texto", "requerido": true },
+        "contenido": { "tipo": "objeto", "requerido": true }
+      },
+      "efectos": "archivo disponible para descargar"
+    },
+    {
+      "nombre": "medios.imagen",
+      "descripcion": "Ajusta o exporta una imagen.",
+      "argumentos": { "accion": { "tipo": "opcion", "opciones": ["ajustar", "recortar", "redimensionar", "exportar"], "requerido": true }, "parametros": { "tipo": "objeto" } },
+      "efectos": "ninguno hasta exportar"
+    },
+    {
+      "nombre": "medios.audio",
+      "descripcion": "Mide, normaliza, recorta o exporta audio.",
+      "argumentos": { "accion": { "tipo": "opcion", "opciones": ["medir", "normalizar", "recortar", "exportar"], "requerido": true }, "parametros": { "tipo": "objeto" } },
+      "efectos": "ninguno hasta exportar"
+    },
+    {
+      "nombre": "medios.video",
+      "descripcion": "Edita una línea de tiempo y exporta video.",
+      "argumentos": { "accion": { "tipo": "opcion", "opciones": ["agregar_clip", "recortar", "transicion", "titulo", "subtitulos", "exportar"], "requerido": true }, "parametros": { "tipo": "objeto" } },
+      "efectos": "ninguno hasta exportar"
+    },
+    {
+      "nombre": "medios.grafica",
+      "descripcion": "Dibuja una gráfica a partir de datos calculados.",
+      "argumentos": { "tipo": { "tipo": "opcion", "opciones": ["barras", "lineas", "dispersion", "apiladas"], "requerido": true }, "datos": { "tipo": "objeto", "requerido": true }, "titulo": { "tipo": "texto" } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "skills.cargar",
+      "descripcion": "Carga las instrucciones de una skill.",
+      "argumentos": { "nombre": { "tipo": "texto", "requerido": true } },
+      "efectos": "ninguno"
+    },
+    {
+      "nombre": "usuario.preguntar",
+      "descripcion": "Hace una pregunta breve con opciones.",
+      "argumentos": { "pregunta": { "tipo": "texto", "requerido": true }, "opciones": { "tipo": "lista", "elementos": "texto" } },
+      "efectos": "espera respuesta"
+    },
+    {
+      "nombre": "usuario.confirmar",
+      "descripcion": "Pide confirmación explícita para una acción con efectos.",
+      "argumentos": { "accion": { "tipo": "texto", "requerido": true }, "detalle": { "tipo": "texto", "requerido": true } },
+      "efectos": "espera respuesta; sin confirmación no se ejecuta la acción"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest)",
+      "Bash(python -m pytest *)",
+      "Bash(py -m pytest *)",
+      "Bash(node --test *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(ollama ps)",
+      "Bash(ollama list)",
+      "Bash(python -m modo_pro.nube.repositorio *)",
+      "PowerShell(python -m pytest *)",
+      "PowerShell(git status)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)",
+      "PowerShell(ollama ps)",
+      "PowerShell(Get-Process *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git commit *)",
+      "Bash(pip install *)",
+      "Bash(python -m pip install *)",
+      "Bash(winget install *)",
+      "Bash(npm install *)",
+      "Bash(setx *)",
+      "Bash(ollama pull *)",
+      "Bash(ollama rm *)",
+      "Bash(ollama stop *)",
+      "PowerShell(git push *)",
+      "PowerShell(git commit *)",
+      "PowerShell(pip install *)",
+      "PowerShell(winget install *)",
+      "PowerShell(setx *)",
+      "PowerShell(Remove-Item *)",
+      "Bash(rm *)"
+    ],
+    "deny": [
+      "Read(**/llave.bin)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(**/llave.bin)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(tailscale funnel *)",
+      "Bash(rm -rf *)",
+      "PowerShell(git push --force *)",
+      "PowerShell(git push -f *)",
+      "PowerShell(tailscale funnel *)"
+    ]
+  }
+}

@@ -1,0 +1,844 @@
+{
+ "tema": "programacion",
+ "afirmaciones": [
+  {
+   "id": "4ff065ff-e869-4129-9f5e-f9522d394702",
+   "texto": "Un lenguaje de marcado o lenguaje de marcas es una forma de codificar un documento que, junto con el texto, incorpora etiquetas o marcas que contienen información adicional acerca de la estructura del texto o su presentación.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Lenguaje de marcado"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Lenguaje_de_marcado",
+     "titulo": "Lenguaje de marcado",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-02",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un lenguaje de marcado o lenguaje de marcas es una forma de codificar un documento que, junto con el texto, incorpora et"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:58.122Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:06:58.122Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "a8d4acad-2570-43fc-ba60-1193b939e355",
+   "texto": "HTML, acrónimo en inglés de HyperText Markup Language («lenguaje de marcado de hipertexto»), hace referencia al lenguaje de marcado utilizado en la creación de páginas web.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "HTML"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/HTML",
+     "titulo": "HTML",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "HTML, acrónimo en inglés de HyperText Markup Language («lenguaje de marcado de hipertexto»), hace referencia al lenguaje"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:58.122Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:06:58.122Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "f5a7d76d-eba9-4a16-bbf1-a37162bc901d",
+   "texto": "Define una estructura básica y un código (denominado código HTML) para la presentación de contenido de una página web, que incluye texto, imágenes, videos, juegos, entre otros elementos.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "HTML"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/HTML",
+     "titulo": "HTML",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Define una estructura básica y un código (denominado código HTML) para la presentación de contenido de una página web, q"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:58.122Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:06:58.122Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "27562474-4dfd-477a-8ec0-ce0a6dbbefbe",
+   "texto": "Stylus es un lenguaje preprocesador de hojas de estilo dinámico que se compila en hojas de estilo en cascada (CSS).",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Stylus (lenguaje de hojas de estilo)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Stylus_(lenguaje_de_hojas_de_estilo)",
+     "titulo": "Stylus (lenguaje de hojas de estilo)",
+     "tipo": "enciclopedia",
+     "fecha": "2020-11-02",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Stylus es un lenguaje preprocesador de hojas de estilo dinámico que se compila en hojas de estilo en cascada (CSS)."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:59.654Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:06:59.654Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "39665925-f49d-4b95-b849-6848f3244ca0",
+   "texto": "Está considerado como la cuarta sintaxis de preprocesador CSS más utilizada. Fue creado por TJ Holowaychuk, un antiguo programador de Node.js y creador del lenguaje Luna.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Stylus (lenguaje de hojas de estilo)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Stylus_(lenguaje_de_hojas_de_estilo)",
+     "titulo": "Stylus (lenguaje de hojas de estilo)",
+     "tipo": "enciclopedia",
+     "fecha": "2020-11-02",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Está considerado como la cuarta sintaxis de preprocesador CSS más utilizada. Fue creado por TJ Holowaychuk, un antiguo p"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:06:59.654Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:06:59.654Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "ce1f9cbf-4f8f-4d8c-9f52-04eb5dfc572a",
+   "texto": "JavaScript (abreviado comúnmente JS) es un lenguaje de programación interpretado, dialecto del estándar ECMAScript.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "JavaScript"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/JavaScript",
+     "titulo": "JavaScript",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "JavaScript (abreviado comúnmente JS) es un lenguaje de programación interpretado, dialecto del estándar ECMAScript."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:01.198Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:01.198Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "2f78427c-9a05-4efb-bfcd-cc5dd42a38a3",
+   "texto": "Java es un lenguaje de programación y una plataforma informática que fue comercializada por primera vez en 1995 por Sun Microsystems.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Java (lenguaje de programación)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Java_(lenguaje_de_programaci%C3%B3n)",
+     "titulo": "Java (lenguaje de programación)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Java es un lenguaje de programación y una plataforma informática que fue comercializada por primera vez en 1995 por Sun "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:01.198Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:01.198Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "0a2ec785-7c1f-46da-b33d-c8fddb08afdb",
+   "texto": "Python es un lenguaje de alto nivel de programación interpretado cuya filosofía hace hincapié en la legibilidad de su código.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Python"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Python",
+     "titulo": "Python",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-27",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Python es un lenguaje de alto nivel de programación interpretado cuya filosofía hace hincapié en la legibilidad de su có"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:07.662Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:07.662Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "d18ba608-4f7d-4add-b99e-f3e5aff81d09",
+   "texto": "A todo este conjunto de órdenes escritas mediante un lenguaje de programación se le denomina programa informático.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Lenguaje de programación"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Lenguaje_de_programaci%C3%B3n",
+     "titulo": "Lenguaje de programación",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "A todo este conjunto de órdenes escritas mediante un lenguaje de programación se le denomina programa informático."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:07.662Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:07.662Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "64fcf293-01dc-4c8b-8235-8019f7bfac5e",
+   "texto": "Un lenguaje de consulta es un lenguaje informático usado para hacer consultas en bases de datos y sistemas de información.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Lenguaje de consulta"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Lenguaje_de_consulta",
+     "titulo": "Lenguaje de consulta",
+     "tipo": "enciclopedia",
+     "fecha": "2022-11-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un lenguaje de consulta es un lenguaje informático usado para hacer consultas en bases de datos y sistemas de informació"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:18.916Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:18.917Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e35837eb-b8f4-45c0-89fe-47b9e28642c8",
+   "texto": "Una pila (stack en inglés) es una lista ordenada o estructura de datos que permite almacenar y recuperar datos, siendo el modo de acceso a sus elementos de tipo LIFO (del inglés Last In, First Out, «último en entrar, primero en salir»).",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Pila (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Pila_(inform%C3%A1tica)",
+     "titulo": "Pila (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-30",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una pila (stack en inglés) es una lista ordenada o estructura de datos que permite almacenar y recuperar datos, siendo e"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:20.449Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:20.449Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e0b65e7b-faa9-476d-b2f3-7eed1ec3ad05",
+   "texto": "Una pila acotada es una estructura de datos de tipo LIFO (el último elemento en entrar, es el primero en salir) cuyo tamaño máximo queda limitado en su especificación.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Pila acotada"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Pila_acotada",
+     "titulo": "Pila acotada",
+     "tipo": "enciclopedia",
+     "fecha": "2021-11-27",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una pila acotada es una estructura de datos de tipo LIFO (el último elemento en entrar, es el primero en salir) cuyo tam"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:20.449Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:20.450Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "971bdb02-f1f9-4bfc-aead-73afc250f60a",
+   "texto": "Una cola (también llamada fila) es un tipo de dato abstracto, caracterizada por ser una secuencia de elementos en la que la operación de inserción push se realiza por un extremo y la operación de extracción pull por el otro.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Cola (informática)"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cola_(inform%C3%A1tica)",
+     "titulo": "Cola (informática)",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-05",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una cola (también llamada fila) es un tipo de dato abstracto, caracterizada por ser una secuencia de elementos en la que"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:21.958Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:21.958Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "92ac323d-2b61-4384-9558-fd3dfc90a671",
+   "texto": "Una cola de prioridades es un tipo de dato abstracto similar a una cola en la que los elementos tienen adicionalmente, una prioridad asignada. En una cola de prioridades un elemento con mayor prioridad será desencolado antes que un elemento de menor prioridad.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Cola de prioridades"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cola_de_prioridades",
+     "titulo": "Cola de prioridades",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-18",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Una cola de prioridades es un tipo de dato abstracto similar a una cola en la que los elementos tienen adicionalmente, u"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:21.958Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:21.958Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "7c91b614-cd47-4a91-affe-6436a0f0bacf",
+   "texto": "Si dos elementos tienen la misma prioridad, se desencolarán siguiendo el orden de cola.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Cola de prioridades"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cola_de_prioridades",
+     "titulo": "Cola de prioridades",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-18",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Si dos elementos tienen la misma prioridad, se desencolarán siguiendo el orden de cola."
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:21.958Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:21.958Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "98790125-07e8-4b55-8d23-1e19b1e174ca",
+   "texto": "Un árbol binario de búsqueda también llamado BST (acrónimo del inglés Binary Search Tree) es un tipo particular de árbol binario que presenta una estructura de datos en forma de árbol usada en informática.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Árbol binario de búsqueda"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/%C3%81rbol_binario_de_b%C3%BAsqueda",
+     "titulo": "Árbol binario de búsqueda",
+     "tipo": "enciclopedia",
+     "fecha": "2026-08-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Un árbol binario de búsqueda también llamado BST (acrónimo del inglés Binary Search Tree) es un tipo particular de árbol"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:23.513Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:23.513Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "394303b2-b668-4852-9aa2-c968bfcbb48e",
+   "texto": "En ciencias de la computación, un árbol binario de búsqueda autobalanceable o equilibrado es un árbol binario de búsqueda que intenta mantener su altura, o el número de niveles de nodos bajo la raíz, tan pequeños como sea posible en todo momento, automáticamente.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Árbol binario de búsqueda autobalanceable"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/%C3%81rbol_binario_de_b%C3%BAsqueda_autobalanceable",
+     "titulo": "Árbol binario de búsqueda autobalanceable",
+     "tipo": "enciclopedia",
+     "fecha": "2025-03-10",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En ciencias de la computación, un árbol binario de búsqueda autobalanceable o equilibrado es un árbol binario de búsqued"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:23.513Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:23.514Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "7333cb1c-4c4c-498f-aee8-7f25b5e24c0d",
+   "texto": "Mantener baja la altura se consigue habitualmente realizando transformaciones en el árbol, como la rotación de árboles, en momentos clave.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Árbol binario de búsqueda autobalanceable"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/%C3%81rbol_binario_de_b%C3%BAsqueda_autobalanceable",
+     "titulo": "Árbol binario de búsqueda autobalanceable",
+     "tipo": "enciclopedia",
+     "fecha": "2025-03-10",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Mantener baja la altura se consigue habitualmente realizando transformaciones en el árbol, como la rotación de árboles, "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:23.513Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:23.514Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "43901ca2-2753-490a-b1a2-bec144440bdc",
+   "texto": "árbol binario de búsqueda fue fundado o creado en 1 de enero de 1960.",
+   "tipo": "evento",
+   "tema": "programacion",
+   "entidades": [
+    "árbol binario de búsqueda"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q623818",
+     "titulo": "árbol binario de búsqueda",
+     "tipo": "datos_estructurados",
+     "licencia": "CC0"
+    }
+   ],
+   "citas": [
+    "P571: 1 de enero de 1960"
+   ],
+   "confianza": 0.8,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:23.719Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:23.719Z",
+   "origen": "investigacion",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "9abcd039-c8a3-4b48-a1d7-30b5a396de1c",
+   "texto": "En análisis de algoritmos, una cota superior asintótica es una función que sirve de cota superior de otra función cuando el argumento tiende a infinito.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Cota superior asintótica"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cota_superior_asint%C3%B3tica",
+     "titulo": "Cota superior asintótica",
+     "tipo": "enciclopedia",
+     "fecha": "2026-03-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En análisis de algoritmos, una cota superior asintótica es una función que sirve de cota superior de otra función cuando"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:25.363Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:25.363Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "b0e225c7-ef8f-4d60-a6a1-7000da4c50c0",
+   "texto": "Usualmente se utiliza la notación de Landau: O(g(x)), Orden de g(x), coloquialmente llamada Notación O Grande, para referirse a las funciones acotadas superiormente por la función g(x).",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Cota superior asintótica"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Cota_superior_asint%C3%B3tica",
+     "titulo": "Cota superior asintótica",
+     "tipo": "enciclopedia",
+     "fecha": "2026-03-13",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Usualmente se utiliza la notación de Landau: O(g(x)), Orden de g(x), coloquialmente llamada Notación O Grande, para refe"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:25.363Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:25.363Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "9d6f83b6-beb7-4185-ad23-fb8392b2d255",
+   "texto": "La notación polaca inversa, notación de postfijo, o notación posfija (en inglés, Reverse Polish Notation, o RPN), es un método algebraico alternativo de introducción de datos.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Notación polaca inversa"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Notaci%C3%B3n_polaca_inversa",
+     "titulo": "Notación polaca inversa",
+     "tipo": "enciclopedia",
+     "fecha": "2026-07-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La notación polaca inversa, notación de postfijo, o notación posfija (en inglés, Reverse Polish Notation, o RPN), es un "
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:25.363Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:25.363Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "cf9aa6e6-7981-4724-b738-2605f75e7e38",
+   "texto": "Su nombre viene por analogía con la relacionada notación polaca, una notación de prefijo introducida en 1920 por el matemático polaco Jan Łukasiewicz en donde cada operador está antes de sus operandos.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Notación polaca inversa"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Notaci%C3%B3n_polaca_inversa",
+     "titulo": "Notación polaca inversa",
+     "tipo": "enciclopedia",
+     "fecha": "2026-07-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Su nombre viene por analogía con la relacionada notación polaca, una notación de prefijo introducida en 1920 por el mate"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:25.363Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:25.363Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e81116a8-3862-4899-8f1c-0420cbb9fa9a",
+   "texto": "En la notación polaca inversa es al revés: primero están los operandos y después viene el operador que va a realizar los cálculos sobre ellos.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Notación polaca inversa"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Notaci%C3%B3n_polaca_inversa",
+     "titulo": "Notación polaca inversa",
+     "tipo": "enciclopedia",
+     "fecha": "2026-07-20",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "En la notación polaca inversa es al revés: primero están los operandos y después viene el operador que va a realizar los"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:25.363Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:25.363Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "6d88eff8-2f3f-42a1-9ba8-5f0be9e1f25d",
+   "texto": "Se llama control de versiones a la gestión de los diversos cambios que se realizan sobre los elementos de algún producto o una configuración del mismo.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Control de versiones"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Control_de_versiones",
+     "titulo": "Control de versiones",
+     "tipo": "enciclopedia",
+     "fecha": "2026-03-28",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Se llama control de versiones a la gestión de los diversos cambios que se realizan sobre los elementos de algún producto"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:26.892Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:26.892Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "45ecea5d-4278-413b-a906-62b8be0061eb",
+   "texto": "Git es un software de control de versiones diseñado por Linus Torvalds, pensando en la eficiencia, la confiabilidad y compatibilidad del mantenimiento de versiones de aplicaciones informáticas cuando estas tienen un gran número de archivos de código fuente.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "Git"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Git",
+     "titulo": "Git",
+     "tipo": "enciclopedia",
+     "fecha": "2026-03-22",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Git es un software de control de versiones diseñado por Linus Torvalds, pensando en la eficiencia, la confiabilidad y co"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:26.892Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:26.892Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "610c14be-db59-4720-b7e0-eaa5e3684e3d",
+   "texto": "JSON (acrónimo de JavaScript Object Notation, 'notación de objeto de JavaScript') es un formato de texto sencillo para el intercambio de datos.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "JSON"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/JSON",
+     "titulo": "JSON",
+     "tipo": "enciclopedia",
+     "fecha": "2026-11-26",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "JSON (acrónimo de JavaScript Object Notation, 'notación de objeto de JavaScript') es un formato de texto sencillo para e"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:49.496Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:49.497Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "2364dec2-9d00-4983-be70-fe524983dc6c",
+   "texto": "GeoJSON es un formato estándar abierto diseñado para representar elementos geográficos sencillos, junto con sus atributos no espaciales, basado en JavaScript Object Notation. El formato es ampliamente utilizado en aplicaciones de cartografía en entornos web al permitir el intercambio de datos de manera rápida, ligera y sencilla.",
+   "tipo": "definicion",
+   "tema": "programacion",
+   "entidades": [
+    "GeoJSON"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/GeoJSON",
+     "titulo": "GeoJSON",
+     "tipo": "enciclopedia",
+     "fecha": "2026-12-10",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "GeoJSON es un formato estándar abierto diseñado para representar elementos geográficos sencillos, junto con sus atributo"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:49.497Z",
+   "revisada": "2026-12-14T23:07:49.541Z",
+   "caduca": "2036-12-11T23:07:49.497Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

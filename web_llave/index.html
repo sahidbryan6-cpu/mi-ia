@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi IA</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>Mi IA</h1>
+    <p id="estado-llave" class="llave desconectada" role="status" aria-live="polite">Buscando la llave…</p>
+    <button id="abrir-ajustes" class="boton secundario" type="button" aria-haspopup="dialog">Ajustes</button>
+  </header>
+
+  <main>
+    <section id="conversacion" class="conversacion" aria-label="Conversación" aria-live="polite"></section>
+
+    <form id="formulario" class="formulario">
+      <label for="mensaje" class="oculto">Escribe tu mensaje</label>
+      <textarea id="mensaje" rows="2" placeholder="Escribe tu mensaje…" aria-describedby="ayuda-enter" required></textarea>
+      <button id="enviar" class="boton" type="submit">Enviar</button>
+      <p id="ayuda-enter" class="solo-lector">Enter envía; Shift más Enter cambia de línea.</p>
+      <button id="detener" class="boton secundario" type="button" hidden>Detener</button>
+    </form>
+  </main>
+
+  <dialog id="ajustes" aria-labelledby="titulo-ajustes">
+    <form method="dialog" id="form-ajustes">
+      <h2 id="titulo-ajustes">Ajustes de conexión</h2>
+      <label for="url">Dirección de tu Mi IA</label>
+      <input id="url" type="url" placeholder="http://mi-pc:8765 (vacío = esta misma página)">
+      <label for="token">Token</label>
+      <input id="token" type="password" autocomplete="off" placeholder="Pégalo una vez; créalo en la PC con /llave token">
+      <label class="casilla"><input id="recordar" type="checkbox"> Recordar en este dispositivo</label>
+      <p class="nota">El token no se manda a ningún otro lugar. Si este dispositivo no es tuyo, no lo recuerdes.</p>
+      <div class="acciones">
+        <button class="boton" value="guardar" id="guardar-ajustes">Guardar</button>
+        <button class="boton secundario" value="cancelar">Cancelar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="permiso" aria-labelledby="titulo-permiso" aria-describedby="texto-permiso">
+    <form method="dialog" id="form-permiso">
+      <h2 id="titulo-permiso">Mi IA pide permiso</h2>
+      <p id="texto-permiso"></p>
+      <p id="riesgo-permiso" class="nota"></p>
+      <div id="caja-pin" hidden>
+        <label for="pin">PIN (estás fuera de casa)</label>
+        <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="8">
+      </div>
+      <p id="error-permiso" class="error" role="alert"></p>
+      <div class="acciones">
+        <button class="boton" value="si" id="permiso-si">Sí, hazlo</button>
+        <button class="boton secundario" value="no" id="permiso-no">No</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+{
+ "tema": "fisica",
+ "afirmaciones": [
+  {
+   "id": "d4e318f9-aeac-4271-91ad-d62b8a7430fd",
+   "texto": "La ley de Ohm,  postulada por el físico y matemático alemán Georg Simon Ohm, es una ley básica para entender los fundamentos principales de los circuitos eléctricos.",
+   "tipo": "definicion",
+   "tema": "fisica",
+   "entidades": [
+    "Ley de Ohm"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Ley_de_Ohm",
+     "titulo": "Ley de Ohm",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-03",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "La ley de Ohm,  postulada por el físico y matemático alemán Georg Simon Ohm, es una ley básica para entender los fundame"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:36.731Z",
+   "revisada": "2026-12-14T23:07:36.846Z",
+   "caduca": "2036-12-11T23:07:36.731Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "e4c7349c-2774-407d-a6db-1fccf5491284",
+   "texto": "Ohm completó la ley introduciendo la noción de resistencia eléctrica R; que es el factor de proporcionalidad que aparece en la relación entre V e I:",
+   "tipo": "definicion",
+   "tema": "fisica",
+   "entidades": [
+    "Ley de Ohm"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Ley_de_Ohm",
+     "titulo": "Ley de Ohm",
+     "tipo": "enciclopedia",
+     "fecha": "2026-09-03",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Ohm completó la ley introduciendo la noción de resistencia eléctrica R; que es el factor de proporcionalidad que aparece"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:36.731Z",
+   "revisada": "2026-12-14T23:07:36.846Z",
+   "caduca": "2036-12-11T23:07:36.731Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  },
+  {
+   "id": "1e64a8fd-d996-45d3-8314-f2a0843c4a37",
+   "texto": "Georg Simon Ohm (Erlangen, Baviera; 16 de marzo de 1789 - Múnich, 6 de julio de 1854) fue un físico y matemático  alemán que aportó a la teoría de la electricidad la ley de Ohm.",
+   "tipo": "definicion",
+   "tema": "fisica",
+   "entidades": [
+    "Georg Simon Ohm"
+   ],
+   "fecha_hecho": null,
+   "fuentes": [
+    {
+     "url": "https://es.wikipedia.org/wiki/Georg_Simon_Ohm",
+     "titulo": "Georg Simon Ohm",
+     "tipo": "enciclopedia",
+     "fecha": "2026-10-25",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
+   "citas": [
+    "Georg Simon Ohm (Erlangen, Baviera; 16 de marzo de 1789 - Múnich, 6 de julio de 1854) fue un físico y matemático  alemán"
+   ],
+   "confianza": 0.7,
+   "estado": "una_fuente",
+   "creada": "2026-12-14T23:07:36.731Z",
+   "revisada": "2026-12-14T23:07:36.846Z",
+   "caduca": "2036-12-11T23:07:36.731Z",
+   "origen": "investigacion_programada",
+   "version": 1,
+   "contradice": []
+  }
+ ]
+}

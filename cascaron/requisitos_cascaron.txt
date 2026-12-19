@@ -1,0 +1,8 @@
+# El cascarón de Mi IA (versión 8): lo mínimo para usar Mi IA con el modelo en GitHub Models.
+# Nada de esto carga un modelo en tu RAM. Las bibliotecas de Office solo se cargan cuando creas un documento.
+python-docx
+openpyxl
+python-pptx
+pypdf
+pillow
+# Opcionales (solo si vas a usar esas áreas en tu PC): cairocffi (carteles), opencv-python y faster-whisper (video).

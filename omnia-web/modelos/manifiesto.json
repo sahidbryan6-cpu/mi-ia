@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "tallas": {
+  "diminuto": {
+   "version": "diminuto-20261214-p200",
+   "pasos": 200,
+   "perdida_validacion": 5.8988,
+   "bytes": 20080128,
+   "datos": "Wikipedia en español (CC BY-SA 4.0), volcado 2023-11-01",
+   "recomendada": "diminuto-20261214-p200",
+   "versiones": [
+    "diminuto-20261214-p200"
+   ]
+  }
+ }
+}

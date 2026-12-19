@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "temas": [
+  {
+   "tema": "computacion",
+   "archivo": "tema-computacion.json",
+   "version": 16
+  },
+  {
+   "tema": "redes",
+   "archivo": "tema-redes.json",
+   "version": 5
+  },
+  {
+   "tema": "programacion",
+   "archivo": "tema-programacion.json",
+   "version": 11
+  },
+  {
+   "tema": "inteligencia_artificial",
+   "archivo": "tema-inteligencia-artificial.json",
+   "version": 2
+  },
+  {
+   "tema": "geografia_mexico",
+   "archivo": "tema-geografia-mexico.json",
+   "version": 1
+  },
+  {
+   "tema": "historia_mexico",
+   "archivo": "tema-historia-mexico.json",
+   "version": 2
+  },
+  {
+   "tema": "fisica",
+   "archivo": "tema-fisica.json",
+   "version": 1
+  },
+  {
+   "tema": "matematicas",
+   "archivo": "tema-matematicas.json",
+   "version": 2
+  }
+ ],
+ "actualizado": "2026-12-14T23:06:46.957Z"
+}

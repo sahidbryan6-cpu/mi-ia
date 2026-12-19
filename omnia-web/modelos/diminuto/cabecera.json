@@ -1,0 +1,920 @@
+{
+ "version": "diminuto-20261214-p200",
+ "formato": 1,
+ "config": {
+  "vocab": 16384,
+  "d_modelo": 384,
+  "n_capas": 8,
+  "n_cabezas": 6,
+  "n_cabezas_kv": 2,
+  "d_ffn": 1024,
+  "contexto": 2048,
+  "rope_base": 10000.0,
+  "eps": 1e-05,
+  "embeddings_atados": true,
+  "rope_estilo": "mitades"
+ },
+ "tensores": [
+  {
+   "nombre": "tok_emb",
+   "forma": [
+    16384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 0,
+   "bytes": 6291456,
+   "desp_escala": 6291456,
+   "bytes_escala": 393216
+  },
+  {
+   "nombre": "norm_final",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 6684672,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.0.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 6686208,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.0.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 6687744,
+   "bytes": 147456,
+   "desp_escala": 6835200,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.0.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 6844416,
+   "bytes": 49152,
+   "desp_escala": 6893568,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.0.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 6896640,
+   "bytes": 49152,
+   "desp_escala": 6945792,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.0.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 6948864,
+   "bytes": 147456,
+   "desp_escala": 7096320,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.0.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 7105536,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.0.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 7107072,
+   "bytes": 393216,
+   "desp_escala": 7500288,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.0.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 7524864,
+   "bytes": 393216,
+   "desp_escala": 7918080,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.0.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 7942656,
+   "bytes": 393216,
+   "desp_escala": 8335872,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.1.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 8360448,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.1.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 8361984,
+   "bytes": 147456,
+   "desp_escala": 8509440,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.1.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 8518656,
+   "bytes": 49152,
+   "desp_escala": 8567808,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.1.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 8570880,
+   "bytes": 49152,
+   "desp_escala": 8620032,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.1.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 8623104,
+   "bytes": 147456,
+   "desp_escala": 8770560,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.1.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 8779776,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.1.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 8781312,
+   "bytes": 393216,
+   "desp_escala": 9174528,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.1.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 9199104,
+   "bytes": 393216,
+   "desp_escala": 9592320,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.1.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 9616896,
+   "bytes": 393216,
+   "desp_escala": 10010112,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.2.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 10034688,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.2.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10036224,
+   "bytes": 147456,
+   "desp_escala": 10183680,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.2.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10192896,
+   "bytes": 49152,
+   "desp_escala": 10242048,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.2.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10245120,
+   "bytes": 49152,
+   "desp_escala": 10294272,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.2.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10297344,
+   "bytes": 147456,
+   "desp_escala": 10444800,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.2.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 10454016,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.2.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10455552,
+   "bytes": 393216,
+   "desp_escala": 10848768,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.2.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 10873344,
+   "bytes": 393216,
+   "desp_escala": 11266560,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.2.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 11291136,
+   "bytes": 393216,
+   "desp_escala": 11684352,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.3.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 11708928,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.3.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 11710464,
+   "bytes": 147456,
+   "desp_escala": 11857920,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.3.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 11867136,
+   "bytes": 49152,
+   "desp_escala": 11916288,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.3.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 11919360,
+   "bytes": 49152,
+   "desp_escala": 11968512,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.3.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 11971584,
+   "bytes": 147456,
+   "desp_escala": 12119040,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.3.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 12128256,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.3.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 12129792,
+   "bytes": 393216,
+   "desp_escala": 12523008,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.3.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 12547584,
+   "bytes": 393216,
+   "desp_escala": 12940800,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.3.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 12965376,
+   "bytes": 393216,
+   "desp_escala": 13358592,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.4.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 13383168,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.4.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 13384704,
+   "bytes": 147456,
+   "desp_escala": 13532160,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.4.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 13541376,
+   "bytes": 49152,
+   "desp_escala": 13590528,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.4.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 13593600,
+   "bytes": 49152,
+   "desp_escala": 13642752,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.4.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 13645824,
+   "bytes": 147456,
+   "desp_escala": 13793280,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.4.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 13802496,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.4.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 13804032,
+   "bytes": 393216,
+   "desp_escala": 14197248,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.4.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 14221824,
+   "bytes": 393216,
+   "desp_escala": 14615040,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.4.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 14639616,
+   "bytes": 393216,
+   "desp_escala": 15032832,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.5.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 15057408,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.5.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15058944,
+   "bytes": 147456,
+   "desp_escala": 15206400,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.5.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15215616,
+   "bytes": 49152,
+   "desp_escala": 15264768,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.5.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15267840,
+   "bytes": 49152,
+   "desp_escala": 15316992,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.5.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15320064,
+   "bytes": 147456,
+   "desp_escala": 15467520,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.5.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 15476736,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.5.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15478272,
+   "bytes": 393216,
+   "desp_escala": 15871488,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.5.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 15896064,
+   "bytes": 393216,
+   "desp_escala": 16289280,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.5.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 16313856,
+   "bytes": 393216,
+   "desp_escala": 16707072,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.6.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 16731648,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.6.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 16733184,
+   "bytes": 147456,
+   "desp_escala": 16880640,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.6.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 16889856,
+   "bytes": 49152,
+   "desp_escala": 16939008,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.6.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 16942080,
+   "bytes": 49152,
+   "desp_escala": 16991232,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.6.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 16994304,
+   "bytes": 147456,
+   "desp_escala": 17141760,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.6.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 17150976,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.6.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 17152512,
+   "bytes": 393216,
+   "desp_escala": 17545728,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.6.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 17570304,
+   "bytes": 393216,
+   "desp_escala": 17963520,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.6.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 17988096,
+   "bytes": 393216,
+   "desp_escala": 18381312,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.7.norm_atn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 18405888,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.7.wq",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 18407424,
+   "bytes": 147456,
+   "desp_escala": 18554880,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.7.wk",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 18564096,
+   "bytes": 49152,
+   "desp_escala": 18613248,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.7.wv",
+   "forma": [
+    128,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 18616320,
+   "bytes": 49152,
+   "desp_escala": 18665472,
+   "bytes_escala": 3072
+  },
+  {
+   "nombre": "capas.7.wo",
+   "forma": [
+    384,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 18668544,
+   "bytes": 147456,
+   "desp_escala": 18816000,
+   "bytes_escala": 9216
+  },
+  {
+   "nombre": "capas.7.norm_ffn",
+   "forma": [
+    384
+   ],
+   "tipo": "f32",
+   "desp": 18825216,
+   "bytes": 1536
+  },
+  {
+   "nombre": "capas.7.w1",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 18826752,
+   "bytes": 393216,
+   "desp_escala": 19219968,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.7.w2",
+   "forma": [
+    384,
+    1024
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 19244544,
+   "bytes": 393216,
+   "desp_escala": 19637760,
+   "bytes_escala": 24576
+  },
+  {
+   "nombre": "capas.7.w3",
+   "forma": [
+    1024,
+    384
+   ],
+   "tipo": "int8",
+   "grupo": 64,
+   "desp": 19662336,
+   "bytes": 393216,
+   "desp_escala": 20055552,
+   "bytes_escala": 24576
+  }
+ ],
+ "fragmentos": [
+  {
+   "archivo": "w-000.bin",
+   "bytes": 20080128,
+   "sha256": "e44125790b548c39da77c4ec254f0143b5ccdd7f5274bac4b6f22cd0afc6c36c"
+  }
+ ]
+}

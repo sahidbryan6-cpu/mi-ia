@@ -1,0 +1,15 @@
+{
+ "titulo": "Cómo cuidar las áreas verdes",
+ "formato": "vertical",
+ "fps": 30,
+ "subtitulos": true,
+ "escenas": [
+  {"tipo": "titulo", "duracion": 3.5, "titulo": "Fraternidad Tierra", "texto": "Cuidemos las áreas verdes",
+   "narracion": "Te contamos cómo cuidar las áreas verdes de la escuela."},
+  {"tipo": "vinetas", "duracion": 7, "titulo": "Tres acciones", "vinetas": ["Riega en la mañana", "No pises el pasto", "Tira la basura en su lugar"],
+   "narracion": "Tres acciones sencillas hacen la diferencia."},
+  {"tipo": "barras", "duracion": 5, "titulo": "Árboles plantados", "datos": {"Enero": 4, "Febrero": 9, "Marzo": 15},
+   "narracion": "Cada mes plantamos más árboles."},
+  {"tipo": "cierre", "duracion": 3, "titulo": "¡Súmate!", "narracion": "Súmate al proyecto."}
+ ]
+}

@@ -1,0 +1,345 @@
+{
+  "docx": {
+    "descripcion_es": "Crear, leer y editar documentos de Word (.docx): informes, cartas, plantillas, cambios con control de versiones, tablas e imágenes.",
+    "palabras": [
+      "word",
+      "docx",
+      "documento de word",
+      "informe en word",
+      "carta en word",
+      "plantilla de word",
+      "control de cambios",
+      "reporte en word"
+    ]
+  },
+  "xlsx": {
+    "descripcion_es": "Crear, leer y editar hojas de cálculo de Excel (.xlsx, .csv): fórmulas, formatos, gráficas, limpieza de datos y recálculo.",
+    "palabras": [
+      "excel",
+      "xlsx",
+      "hoja de calculo",
+      "hoja de excel",
+      "formulas",
+      "tabla dinamica",
+      "csv",
+      "presupuesto en excel"
+    ]
+  },
+  "pptx": {
+    "descripcion_es": "Crear, leer y editar presentaciones de PowerPoint (.pptx): diapositivas, plantillas, notas del orador, diseño visual.",
+    "palabras": [
+      "powerpoint",
+      "pptx",
+      "presentacion",
+      "diapositivas",
+      "exposicion",
+      "slides"
+    ]
+  },
+  "pdf": {
+    "descripcion_es": "Todo con PDF: extraer texto y tablas, unir, dividir, rotar, marcas de agua, llenar formularios, cifrar y OCR de escaneados.",
+    "palabras": [
+      "pdf",
+      "unir pdf",
+      "dividir pdf",
+      "formulario pdf",
+      "llenar pdf",
+      "marca de agua",
+      "extraer tablas"
+    ]
+  },
+  "frontend-design": {
+    "descripcion_es": "Diseño visual con intención para páginas e interfaces: dirección estética, tipografía y decisiones que no se vean genéricas.",
+    "palabras": [
+      "pagina web",
+      "interfaz",
+      "diseño web",
+      "landing",
+      "frontend",
+      "rediseñar la pagina",
+      "ui"
+    ]
+  },
+  "skill-creator": {
+    "descripcion_es": "Crear habilidades nuevas, mejorarlas y medir si funcionan (evaluaciones, descripción que se active bien).",
+    "palabras": [
+      "crear habilidad",
+      "nueva habilidad",
+      "skill",
+      "mejorar habilidad",
+      "evaluar habilidad"
+    ]
+  },
+  "mcp-builder": {
+    "descripcion_es": "Guía para construir servidores MCP de calidad, para conectar la IA con servicios externos por herramientas.",
+    "palabras": [
+      "mcp",
+      "servidor mcp",
+      "model context protocol",
+      "conectar servicio",
+      "herramientas externas"
+    ]
+  },
+  "theme-factory": {
+    "descripcion_es": "Aplicar un tema visual (colores y tipografía) a presentaciones, documentos, reportes y páginas.",
+    "palabras": [
+      "tema",
+      "paleta de colores",
+      "estilo visual",
+      "colores para la presentacion"
+    ]
+  },
+  "algorithmic-art": {
+    "descripcion_es": "Arte generativo con código (p5.js): campos de flujo, partículas, aleatoriedad con semilla y parámetros interactivos.",
+    "palabras": [
+      "arte generativo",
+      "arte con codigo",
+      "p5",
+      "particulas",
+      "arte algoritmico"
+    ]
+  },
+  "canvas-design": {
+    "descripcion_es": "Diseños visuales estáticos (póster, cartel, arte) en PNG o PDF a partir de una filosofía de diseño original.",
+    "palabras": [
+      "poster",
+      "cartel",
+      "flyer",
+      "diseño estatico",
+      "arte visual",
+      "portada"
+    ]
+  },
+  "internal-comms": {
+    "descripcion_es": "Escribir comunicaciones internas con formatos claros: avisos, boletines, actualizaciones de proyecto, preguntas frecuentes.",
+    "palabras": [
+      "comunicado",
+      "boletin",
+      "aviso interno",
+      "actualizacion de proyecto",
+      "anuncio"
+    ]
+  },
+  "financial-calculator": {
+    "descripcion_es": "Cálculos financieros y comparación de escenarios: préstamos, intereses, ahorro, presupuestos.",
+    "palabras": [
+      "prestamo",
+      "intereses",
+      "ahorro",
+      "finanzas",
+      "presupuesto",
+      "credito",
+      "calculo financiero"
+    ]
+  },
+  "learn": {
+    "descripcion_es": "Ayudar a aprender un tema paso a paso: explicar, practicar y comprobar que se entendió.",
+    "palabras": [
+      "aprender",
+      "enseñame",
+      "estudiar",
+      "repaso",
+      "explicame paso a paso",
+      "examen"
+    ]
+  },
+  "paint": {
+    "descripcion_es": "Pintar una imagen original estilo acuarela escribiendo código (no con un modelo de imágenes).",
+    "palabras": [
+      "acuarela",
+      "pintura",
+      "pintar con codigo",
+      "ilustracion"
+    ]
+  },
+  "web-artifacts-builder": {
+    "descripcion_es": "Construir aplicaciones web de varias piezas (React, Tailwind) empaquetadas en un solo archivo HTML.",
+    "palabras": [
+      "app web",
+      "react",
+      "tailwind",
+      "aplicacion en un html",
+      "componentes web"
+    ]
+  },
+  "prompt-master": {
+    "descripcion_es": "Escribir y mejorar prompts para otras IAs (ChatGPT, generadores de imágenes, agentes de código).",
+    "palabras": [
+      "prompt",
+      "prompts",
+      "instrucciones para una ia",
+      "mejorar prompt",
+      "prompt para midjourney"
+    ]
+  },
+  "vibesec": {
+    "descripcion_es": "Programar páginas web seguras: login, permisos, bases de datos, subida de archivos, XSS e inyección SQL.",
+    "palabras": [
+      "seguridad web",
+      "seguro",
+      "login",
+      "contraseñas",
+      "inyeccion sql",
+      "xss",
+      "vulnerabilidad",
+      "permisos",
+      "subir archivos",
+      "autenticacion"
+    ]
+  },
+  "systematic-debugging": {
+    "descripcion_es": "Encontrar la causa real de un error paso a paso antes de cambiar código (no adivinar).",
+    "palabras": [
+      "error",
+      "falla",
+      "no funciona",
+      "bug",
+      "depurar",
+      "arreglar error",
+      "traceback",
+      "excepcion",
+      "se rompe",
+      "por que falla"
+    ]
+  },
+  "writing-plans": {
+    "descripcion_es": "Escribir un plan de implementación detallado, con pasos chicos y cómo probar cada uno.",
+    "palabras": [
+      "plan",
+      "planear",
+      "planificar",
+      "pasos",
+      "plan de trabajo",
+      "como hacerlo",
+      "organizar proyecto"
+    ]
+  },
+  "executing-plans": {
+    "descripcion_es": "Seguir un plan escrito paso por paso, comprobando cada uno antes de pasar al siguiente.",
+    "palabras": [
+      "seguir el plan",
+      "ejecutar plan",
+      "continuar proyecto",
+      "siguiente paso"
+    ]
+  },
+  "verification-before-completion": {
+    "descripcion_es": "Comprobar de verdad (correr, probar, medir) antes de decir que algo quedó terminado.",
+    "palabras": [
+      "comprobar",
+      "verificar",
+      "terminado",
+      "probar que funciona",
+      "revisar resultado"
+    ]
+  },
+  "test-driven-development": {
+    "descripcion_es": "Programar con pruebas primero: escribir la prueba, verla fallar, hacer el código y mejorarlo.",
+    "palabras": [
+      "pruebas",
+      "prueba unitaria",
+      "pytest",
+      "tdd",
+      "test",
+      "tests",
+      "probar codigo"
+    ]
+  },
+  "brainstorming": {
+    "descripcion_es": "Convertir una idea vaga en un diseño claro haciendo preguntas y comparando opciones antes de construir.",
+    "palabras": [
+      "idea",
+      "lluvia de ideas",
+      "que puedo hacer",
+      "opciones",
+      "disenar idea",
+      "propuesta"
+    ]
+  },
+  "design-taste-frontend": {
+    "descripcion_es": "Diseñar páginas web y landing pages con buen gusto, que no parezcan plantilla genérica.",
+    "palabras": [
+      "pagina web bonita",
+      "landing",
+      "landing page",
+      "diseno web",
+      "portafolio",
+      "que se vea profesional",
+      "sitio web",
+      "interfaz"
+    ]
+  },
+  "redesign-existing-projects": {
+    "descripcion_es": "Mejorar el diseño de una página o app que ya existe sin romper lo que funciona.",
+    "palabras": [
+      "redisenar",
+      "mejorar diseno",
+      "se ve feo",
+      "hacerla mas bonita",
+      "renovar pagina"
+    ]
+  },
+  "minimalist-ui": {
+    "descripcion_es": "Interfaces limpias y minimalistas estilo editorial.",
+    "palabras": [
+      "minimalista",
+      "limpio",
+      "sencillo",
+      "elegante",
+      "editorial"
+    ]
+  },
+  "full-output-enforcement": {
+    "descripcion_es": "Entregar el código completo, sin recortes ni '... resto igual'.",
+    "palabras": [
+      "codigo completo",
+      "archivo completo",
+      "sin recortar",
+      "todo el codigo",
+      "completo"
+    ]
+  },
+  "ui-ux-pro-max": {
+    "descripcion_es": "Guía grande de diseño de interfaces: estilos, paletas, tipografías, accesibilidad y gráficas.",
+    "palabras": [
+      "paleta de colores",
+      "tipografia",
+      "colores",
+      "ux",
+      "ui",
+      "accesibilidad",
+      "diseno de app",
+      "interfaz de usuario",
+      "dashboard"
+    ]
+  },
+  "micro-interaction": {
+    "descripcion_es": "Microanimaciones para botones, formularios y avisos en páginas web.",
+    "palabras": [
+      "animacion",
+      "animar boton",
+      "microinteraccion",
+      "efecto hover",
+      "animaciones web"
+    ]
+  },
+  "60fps-animation": {
+    "descripcion_es": "Animaciones web fluidas a 60 cuadros por segundo, sin trabones.",
+    "palabras": [
+      "animacion fluida",
+      "se traba",
+      "lento",
+      "60fps",
+      "rendimiento animacion"
+    ]
+  },
+  "accessible-animation": {
+    "descripcion_es": "Animaciones que respetan a quien prefiere menos movimiento (accesibilidad).",
+    "palabras": [
+      "accesible",
+      "accesibilidad",
+      "reducir movimiento",
+      "animacion accesible"
+    ]
+  }
+}
