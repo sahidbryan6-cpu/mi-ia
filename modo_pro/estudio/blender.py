@@ -11,6 +11,8 @@ import json
 import os
 import shutil
 import subprocess
+
+from ..herramientas.prioridad import opciones_ligeras
 import sys
 import tempfile
 from dataclasses import dataclass, field
@@ -73,7 +75,8 @@ def correr(script: str, comando: list[str] | None = None, segundos: int = 900, c
     else:
         cmd = comando + ["-b", "--factory-startup", "--python", str(archivo)]
     entorno = dict(os.environ, PYTHONIOENCODING="utf-8")
-    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=segundos, env=entorno)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=segundos, env=entorno,
+                       **opciones_ligeras())
     return r.returncode, (r.stdout + r.stderr)[-4000:]
 
 

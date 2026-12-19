@@ -51,6 +51,8 @@ PIDE_ARCHIVO = re.compile(rf"\b{VERBO_CREAR}\b.*\b(?:informe|reporte|documento|a
                           r"pagina web|csv|txt|markdown|md|monografia|ensayo)\b")
 PIDE_DISENO = re.compile(rf"\b(?:{VERBO_CREAR}|disena|diseña|disename)\b.*\b(?:poster|cartel|afiche|flyer|volante|infografia|"
                          r"presentacion|diapositivas?)\b")
+PIDE_MEDIO = re.compile(r"\b(?:video|videos|mp4|mov|webm|clip|reel|reels|tiktok|animacion|gif|audio|audios|mp3|wav|"
+                        r"podcast|cancion|musica|voz|narracion|locucion|sonido|jingle|subtitulos)\b")
 NOMBRA_DIBUJO = re.compile(r"\b(?:imagen|imagenes|dibujo|foto|ilustracion|pintura|wallpaper|paisaje|cuadro)\b")
 # Office de verdad (Word/Excel/PowerPoint comprobados) lo hace el asistente de la versión 7
 PIDE_OFFICE = re.compile(r"\b(?:word|docx|excel|xlsx|hoja de calculo|powerpoint|pptx|diapositivas?|presentacion)\b")
@@ -304,6 +306,13 @@ class Cerebro:
             yield from self._generar_imagen(str(contexto["ultima_generacion"])[:500])
         elif PIDE_OFFICE.search(n) and not FORMATO_MI_IA.search(n) and self._usar_v7():
             yield from self.asistente.conversar(mensaje, self._conversacion)
+        elif PIDE_MEDIO.search(n) and self._usar_v7():
+            # video, audio y música: el pintor de imágenes no los hace («música de fondo» no es «pinta un fondo»)
+            yield from self.asistente.conversar(mensaje, self._conversacion)
+        elif self._al_experto(n):
+            # con la nube activa, documentos, carteles y piezas de diseño los hace el asistente experto: investiga, usa sus
+            # herramientas (oficina, estudio, Python), guarda donde se pidió y comprueba; la plantilla local es solo sin nube
+            yield from self.asistente.conversar(mensaje, self._conversacion)
         elif pide_documento(n):
             yield from self._crear_archivo(mensaje, n, tema_anterior)
         elif PIDE_IMAGEN.search(n):
@@ -326,6 +335,11 @@ class Cerebro:
             yield from self._conversar_llm(mensaje, n, tema_anterior)
         else:
             yield from self._conversar(mensaje, tema_anterior)
+
+    def _al_experto(self, n: str) -> bool:
+        pide = pide_documento(n) or bool(PIDE_DISENO.search(n)) or bool(PIDE_IMAGEN.search(n) and PIDE_DISENO.search(n))
+        nube = getattr(self, "nube", None)
+        return bool(pide and nube is not None and nube.activa() and self._usar_v7())
 
     def _usar_v7(self) -> bool:
         if not config.USAR_V7:

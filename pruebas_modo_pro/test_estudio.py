@@ -319,3 +319,18 @@ def test_rubrica_2d_atrapa_errores(tmp_path):
     assert contraste_wcag(G._rgb(G.color_legible("#15803d", "#0b0f0c")), G._rgb("#0b0f0c")) >= 4.5
     with pytest.raises(ValueError, match="Formato"):
         G.disenar({"formato": "valla"}, tmp_path / "c")
+
+
+def test_el_espacio_libre_del_cartel_no_queda_vacio(tmp_path):
+    pytest.importorskip("cairocffi")
+    from modo_pro.estudio.grafico2d import disenar, revisar
+    spec = {"formato": "post", "plantilla": "evento",
+            "marca": {"nombre": "ITSOEH", "primario": "#1f3a5f", "secundario": "#f5b700", "fondo": "#0f1b2d", "texto": "#f5f7fa"},
+            "contenido": {"etiqueta": "Feria de ciencias", "titulo": "ITSOEH 2026", "datos": ["Mixquiahuala, Hidalgo"],
+                          "llamado": "Participa"}}
+    d, rutas = disenar(spec, tmp_path / "cartel")
+    rev = revisar(d, rutas, "post")
+    assert not any("hueco" in p for p in rev.problemas) and rev.puntaje >= 95
+    spec["contenido"]["decoracion"] = False                 # se puede apagar: entonces la rúbrica avisa del hueco
+    d2, rutas2 = disenar(spec, tmp_path / "simple")
+    assert any("hueco" in p for p in revisar(d2, rutas2, "post").problemas)

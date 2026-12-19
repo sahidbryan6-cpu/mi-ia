@@ -5,6 +5,8 @@ import json
 import re
 import shutil
 import subprocess
+
+from ..herramientas.prioridad import opciones_ligeras
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +25,7 @@ def ffmpeg() -> str:
 
 def correr(args: list[str], segundos: int = 1800) -> subprocess.CompletedProcess:
     r = subprocess.run([ffmpeg(), "-hide_banner", "-y"] + args, capture_output=True, text=True, encoding="utf-8",
-                       errors="replace", timeout=segundos)
+                       errors="replace", timeout=segundos, **opciones_ligeras())
     return r
 
 

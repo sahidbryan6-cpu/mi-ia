@@ -58,6 +58,18 @@ Reglas del formato:
 - Referencias en APA 7 si es escolar: Apellido, Inicial. (Año). *Título*. Editorial o sitio. URL.
 - Nunca inventes referencias: si no tienes la fuente real, no la pongas.
 
+## Nivel experto (lo que separa un informe de un borrador)
+
+- **Extensión:** si no dicen cuánto, un informe escolar o profesional lleva **de 1,200 a 2,000 palabras** (unas 4 a 6
+  páginas). Menos de 800 palabras es un borrador: no lo entregues así.
+- **"N secciones"** son N títulos de nivel 1 con contenido (Referencias, Índice y Anexos no cuentan). Cada sección
+  con 3 a 5 párrafos y, cuando ayude, un subtítulo de nivel 2, una lista o una tabla con datos reales.
+- **Fuentes:** al menos 3 fuentes serias (organismos, artículos, libros, sitios oficiales). Wikipedia sirve para
+  orientarte, no como referencia final. Cita en el texto (Apellido, año) lo que viene de cada fuente.
+- **Autor:** el nombre del usuario si lo sabes por su memoria; si no, deja "Nombre del alumno" para que lo cambie.
+  Nunca pongas "Asistente de IA" como autor.
+- **Índice:** con 3 o más secciones, `"indice": true`.
+
 ## Comprobación (cuándo está terminado)
 
 - [ ] `revisar_archivo` dice "bien".

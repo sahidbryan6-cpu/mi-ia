@@ -38,6 +38,48 @@ _PREFIJO_CORRECCION = re.compile(r"^\s*(?:(?:no|as[ií] no|eso no|est[aá] mal|m
                                  r"no me gust[oó](?: as[ií])?|no era eso|ojo)\s*[,:;.!-]*\s*)+", re.I)
 
 
+# «no sé», «no gracias», «no hay prisa»… empiezan con «no» pero no corrigen nada
+NO_ES_CORRECCION = re.compile(r"^\s*no\s*[,.]?\s*(s[eé]|sabr[ií]a|gracias|importa|hay (prisa|problema)|te preocupes|pasa nada|"
+                              r"entiendo|puedo|tengo|estoy seguro|lo s[eé])\b", re.I)
+VERBO_DE_REGLA = re.compile(r"\b(usa|usar|pon|poner|ponle|haz|hacer|hazlo|hazla|escribe|escribir|incluye|incluir|agrega|agregar|"
+                            r"quita|quitar|evita|evitar|deja|dejar|guarda|guardar|manda|mandar|responde|responder|habla|"
+                            r"explica|explicar|empieza|termina|revisa|comprueba|pregunta|preguntes|pongas|uses|hagas|"
+                            r"cites?|citar|mant[eé]n|sea|sean|vaya|vayan|va|van|tiene|tienen|debe|deben|quiero|prefiero|"
+                            r"me gusta|no me gusta)\b", re.I)
+
+
+def es_leccion(pedido: str) -> bool:
+    """¿El mensaje fija una regla o corrige la forma de trabajar? «no sé, hazlo tú» o una pregunta no lo son."""
+    t = pedido.strip()
+    if not t or t.endswith("?") or NO_ES_CORRECCION.search(t):
+        return False
+    if not (CORRECCION.search(t) or REGLA.search(t)):
+        return False
+    limpio = limpiar_leccion(t)
+    palabras = len(claves(limpio))
+    if palabras < 3 or len(limpio) > 300:           # muy corto no dice qué hacer; muy largo es un pedido, no una regla
+        return False
+    return bool(REGLA.search(t) or VERBO_DE_REGLA.search(limpio))
+
+
+def leccion_de_criterio(criterio: str) -> str:
+    """'durar 10 segundos' → una regla que sirve para el siguiente trabajo, no solo para este."""
+    n = normalizar(criterio)
+    if "dur" in n:
+        return "Antes de entregar un video o audio, mide su duración (ffprobe) y ajústala a lo que se pidió."
+    if "seccion" in n:
+        return "Antes de entregar un documento, cuenta sus secciones y que coincidan con las pedidas."
+    if "pagina" in n or "palabra" in n:
+        return "Antes de entregar un documento, comprueba que tenga la extensión pedida (páginas o palabras)."
+    if "diapositiva" in n:
+        return "Antes de entregar una presentación, cuenta las diapositivas y que coincidan con las pedidas."
+    if "archivo" in n or "formato" in n or re.search(r"\.\w{2,4}\b", n):
+        return "Antes de entregar, comprueba que el archivo final exista en la carpeta pedida y con el formato pedido."
+    if "vertical" in n or "horizontal" in n or "orientacion" in n:
+        return "Antes de entregar un video o imagen, comprueba su orientación y resolución."
+    return "Antes de entregar, comprueba: " + re.sub(r"\d+(?:[.,]\d+)?", "lo pedido", criterio)
+
+
 def limpiar_leccion(texto: str) -> str:
     """'no, así no: los documentos siempre en Arial' → 'Los documentos siempre en Arial' (la regla, sin el regaño)."""
     t = _PREFIJO_CORRECCION.sub("", texto.strip())
@@ -50,6 +92,12 @@ def _plural(n: int, singular: str, plural: str) -> str:
     return f"{n} {singular if n == 1 else plural}"
 
 
+PREGUNTA_PENDIENTES = re.compile(r"pendiente|que (hacemos|sigue|falta|hago|toca)|en que (nos )?quedamos|que (quedo|qued) "
+                                 r"(sin|pendiente)|retom")
+# notas del proceso, no tareas del usuario: no se guardan como pendientes
+RUIDO_PENDIENTE = re.compile(r"^\s*revisor:|se acabaron las vueltas|la misma herramienta se repet|hubo varios errores seguidos|"
+                             r"no diste permiso|las ias (del equipo )?estaban ocupadas|^\s*\w+ fall[oó] \(", re.I)
+DIAS_PENDIENTE = 7          # un pendiente que nadie retomó en una semana deja de entrar al modelo
 NO_PUDE = re.compile(r"\*\*No pude:\*\*\s*(.+)|No pude:\s*(.+)", re.I)
 
 
@@ -197,7 +245,50 @@ class Mente:
 
     def pendientes(self, todos: bool = False) -> list[Pendiente]:
         lista = [x for x in (_desde(Pendiente, d) for d in self._leer("pendientes.json", [])) if x]
-        return lista if todos else [p for p in lista if p.estado == "abierto"]
+        return lista if todos else [p for p in lista if p.estado == "abierto" and not self._vencido(p)]
+
+    def _vencido(self, p: Pendiente) -> bool:
+        try:
+            return (self.ahora() - dt.datetime.fromisoformat(p.fecha)).days > DIAS_PENDIENTE
+        except ValueError:
+            return False
+
+    def _cerrar_resueltos(self, pedido: str) -> int:
+        """Un trabajo del mismo tema que terminó sin «No pude» resuelve los pendientes que dejó el intento anterior."""
+        c = claves(pedido)
+        lista = self.pendientes(todos=True)
+        cerrados = 0
+        for p in lista:
+            o = set(p.claves)
+            if p.estado == "abierto" and c and o and len(c & o) / max(1, min(len(c), len(o))) >= 0.5:
+                p.estado = "hecho"
+                cerrados += 1
+        if cerrados:
+            self._escribir("pendientes.json", [asdict(p) for p in lista])
+        return cerrados
+
+    def limpiar(self) -> str:
+        """Quita lo que las reglas actuales ya no guardarían (lecciones falsas o demasiado concretas, pendientes vencidos)."""
+        lecciones = self.lecciones()
+        buenas: list[Leccion] = []
+        for l in lecciones:
+            if l.origen == "criterio":
+                general = leccion_de_criterio(l.texto.split(":", 1)[-1]) if l.texto.startswith("Antes de entregar, comprueba:") else l.texto
+                if any(x.texto == general for x in buenas):
+                    continue
+                l.texto, l.claves = general, sorted(claves(general))
+            elif l.origen == "usuario" and not (l.general or es_leccion(l.texto)):
+                continue
+            buenas.append(l)
+        pend = self.pendientes(todos=True)
+        for p in pend:
+            if p.estado == "abierto" and self._vencido(p):
+                p.estado = "vencido"
+            elif p.estado == "abierto" and all(RUIDO_PENDIENTE.search(x) for x in p.texto.split(" (de:")[0].split(";") if x.strip()):
+                p.estado = "ruido"
+        self._escribir("lecciones.json", [asdict(x) for x in buenas])
+        self._escribir("pendientes.json", [asdict(p) for p in pend])
+        return f"Limpié {len(lecciones) - len(buenas)} lección(es) y quedan {len(self.pendientes())} pendiente(s) abiertos."
 
     def trabajo(self, conversacion: str) -> Trabajo:
         d = self._leer("trabajo.json", {}).get(conversacion)
@@ -234,9 +325,11 @@ class Mente:
             if p >= 0.34 or l.general:
                 les.append((p + l.veces * 0.05 + (0.1 if l.general else 0), l))
         r.lecciones = [l for _, l in sorted(les, key=lambda x: -x[0])[:4]]
+        # solo los pendientes del mismo tema: uno ajeno confunde al modelo (le llegan errores de otro trabajo)
         abiertos = self.pendientes()
-        relacionados = [p for p in abiertos if parecido(p.claves) >= 0.34]
-        r.pendientes = (relacionados or abiertos[-2:])[:3] if abiertos else []
+        r.pendientes = [p for p in abiertos if parecido(p.claves) >= 0.34 and len(c & set(p.claves)) >= 2][:3]
+        if not r.pendientes and PREGUNTA_PENDIENTES.search(normalizar(pedido)):
+            r.pendientes = abiertos[-3:]        # «¿qué hacemos hoy?», «¿qué falta?»: ahí sí van todos los abiertos
         return r
 
     def para_el_modelo(self, r: Recuerdo, presupuesto: int = 450) -> str:
@@ -286,12 +379,12 @@ class Mente:
         archivos = [Path(a).name for a in (archivos or [])]
         # 1. lecciones: el usuario corrigió o fijó una regla (sus palabras, tal cual)
         leccion = ""
-        if CORRECCION.search(pedido.strip()) or REGLA.search(pedido):
+        if es_leccion(pedido):
             leccion = limpiar_leccion(pedido)
             if self.aprender(leccion, origen="usuario", general=bool(REGLA.search(pedido))):
                 aprendido.append("lección")
         for c in criterios_fallidos or []:
-            if self.aprender(f"Antes de entregar, comprueba: {c}", origen="criterio"):
+            if self.aprender(leccion_de_criterio(c), origen="criterio"):
                 aprendido.append("lección medida")
         if carril == "rapido" and not archivos:
             return aprendido                       # un saludo no es un episodio
@@ -333,9 +426,14 @@ class Mente:
                 f.write(json.dumps(asdict(e), ensure_ascii=False) + "\n")
             self._recortar_episodios()
             aprendido.append("episodio")
-        # 4. pendientes: lo que la propia entrega dice que no se pudo
+        # 4. pendientes: lo que la propia entrega dice que no se pudo (y si salió bien, se cierran los del mismo tema)
+        if archivos and not NO_PUDE.search(respuesta):
+            if self._cerrar_resueltos(pedido):
+                aprendido.append("pendiente resuelto")
         for m in NO_PUDE.finditer(respuesta):
             texto = _corto((m.group(1) or m.group(2) or "").strip(" .;"), 160)
+            partes = [x.strip() for x in texto.split(";") if x.strip() and not RUIDO_PENDIENTE.search(x)]
+            texto = "; ".join(partes)
             if texto and texto.lower() not in ("nada", "nada.", "—", "-") and _seguro(texto):
                 if self.agregar_pendiente(f"{texto} (de: {ped})", conversacion):
                     aprendido.append("pendiente")

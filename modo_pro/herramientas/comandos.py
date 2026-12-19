@@ -15,6 +15,8 @@ import re
 import shlex
 import shutil
 import subprocess
+
+from .prioridad import opciones_ligeras
 import sys
 import time
 from dataclasses import dataclass
@@ -140,7 +142,8 @@ class Comandos:
         env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1")
         try:
             proc = subprocess.Popen(args, cwd=str(cwd), stdin=subprocess.PIPE if entrada else subprocess.DEVNULL,
-                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
+                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env,
+                                    **opciones_ligeras())
         except FileNotFoundError:
             return ResultadoComando(False, None, "", f"No encontré el programa '{args[0]}'. ¿Está instalado y en el PATH?",
                                     0.0, motivo="programa inexistente")

@@ -58,6 +58,7 @@ class Revision:
     resumen: str = ""
     tipo: str = "general"
     error: str = ""
+    corregido: bool = False          # ya se corrigió lo que señaló (para que el informe no lo cuente como «No pude»)
 
     def graves(self) -> list[Problema]:
         return [p for p in self.problemas if p.gravedad in ("alta", "media")]

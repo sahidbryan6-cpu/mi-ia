@@ -43,7 +43,10 @@ def armar(resultados_criterios=None, usadas=None, supuesto: str = "", revision=N
             inf.no_pude.append(f"{r.criterio.texto} ({r.detalle})")
         else:
             inf.supuse.append(f"{r.criterio.texto}: no se puede medir, lo valoró el revisor")
-    for u in usadas or []:
+    usadas = list(usadas or [])
+    for i, u in enumerate(usadas):
+        if not u.ok and any(v.nombre == u.nombre and v.ok for v in usadas[i + 1:]):
+            continue        # falló y después la misma herramienta funcionó: se corrigió en el camino, no es un «No pude»
         if not u.ok:
             if "no autorizado" in u.texto:
                 inf.no_pude.append(f"{u.nombre}: no diste permiso")
@@ -58,12 +61,17 @@ def armar(resultados_criterios=None, usadas=None, supuesto: str = "", revision=N
     if revision is not None and not getattr(revision, "error", ""):
         if revision.aprobado:
             inf.comprobado.append("revisión independiente aprobada")
+        elif getattr(revision, "corregido", False):
+            # ya se corrigió lo que dijo el revisor: no es un «No pude», pero tampoco se volvió a revisar
+            inf.supuse.append("corregí lo que señaló el revisor; esa corrección no se volvió a revisar")
         else:
             inf.no_pude.extend(f"revisor: {p.que}" for p in revision.graves()[:3])
     if plan is not None:
         for p in plan.pendientes():
             inf.no_pude.append(f"paso del plan sin terminar: {p.texto}")
-    if se_detuvo in ("vueltas", "errores", "repetido"):
+    entrega_comprobada = bool(inf.comprobado) and not any(r.cumple is False for r in resultados_criterios or []) and \
+        (revision is None or getattr(revision, "error", "") or revision.aprobado)
+    if se_detuvo in ("vueltas", "errores", "repetido") and not entrega_comprobada:
         inf.no_pude.append({"vueltas": "se acabaron las vueltas de herramientas",
                             "errores": "hubo varios errores seguidos",
                             "repetido": "la misma herramienta se repetía sin avanzar"}[se_detuvo])

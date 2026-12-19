@@ -1,3 +1,3 @@
 Cargando Mi IA…
-Listo en 2.3 s · {'intenciones': 'listo', 'buscador': 'se abre al usarla', 'gpt': 'falta entrenar', 'vision': 'listo', 'razonamiento': 'listo', 'memoria': '0 recuerdos', 'imagenes': 'listo', 'archivos': 'listo'}
+Listo en 1.2 s · {'intenciones': 'listo', 'buscador': 'se abre al usarla', 'gpt': 'falta entrenar', 'vision': 'listo', 'razonamiento': 'listo', 'memoria': '0 recuerdos', 'imagenes': 'listo', 'archivos': 'listo'}
 Mi IA funcionando en http://localhost:8765 (Ctrl+C para salir)

@@ -39,3 +39,5 @@ Usa `-preset veryfast` al recodificar para no tardar de más.
 - [ ] ffprobe confirma resolución, duración y que hay audio.
 - [ ] Revisa 3 cuadros (inicio, mitad, final) como imagen con `ver_imagen`.
 - [ ] El archivo abre y pesa lo razonable.
+- [ ] **Una sola entrega:** al corregir, sobrescribe el mismo archivo final (o borra las versiones de prueba). El
+      usuario no debe encontrar `video_final_v3.mp4` junto a cuatro intentos; dile el nombre del único archivo bueno.

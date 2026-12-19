@@ -19,7 +19,8 @@ PROGRAMAR = re.compile(r"\b(todos los d[ií]as|cada (semana|d[ií]a|lunes|martes
 HORA = re.compile(r"\b(\d{1,2})(:\d{2})?\s*(am|pm|a\.\s?m\.|p\.\s?m\.|hrs?|horas)?\b|\b(mañana|tarde|noche|mediod[ií]a)\b", re.I)
 PUBLICAR = re.compile(r"\b(publica|sube|push|despliega)\b", re.I)
 DOCUMENTO = re.compile(r"\b(informe|reporte|ensayo|documento|trabajo escrito)\b", re.I)
-FORMATO = re.compile(r"\b(word|docx|pdf|markdown|md|google docs|correo|texto)\b", re.I)
+FORMATO = re.compile(r"\b(word|docx|pdf|markdown|md|google docs|correo|texto|excel|xlsx|csv|hoja de c[aá]lculo|powerpoint|"
+                     r"pptx|presentaci[oó]n|html|p[aá]gina web|json|png|imagen|python|\.py|programa|script|c[oó]digo)\b", re.I)
 
 
 @dataclass

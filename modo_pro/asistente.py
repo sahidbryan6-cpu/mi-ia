@@ -110,8 +110,10 @@ Mente (versión 9):
   /lecciones                   lo que me corregiste o pediste para siempre
   /pendientes                  lo que quedó sin hacer · /pendiente hecho <n> para cerrarlo
   /mente olvida <texto>        borra de mi mente todo lo que tenga ese texto
+  /mente limpiar               quita lecciones falsas o demasiado concretas y pendientes vencidos
 """
 
+RETENER_EMBEDDINGS = "30s"     # modo nube: cuánto se queda cargado en la PC el modelo de búsqueda por significado
 CANDIDATOS = {"general": ["qwen3.5:9b", "qwen3.5:4b", "qwen2.5:7b"], "rapido": ["qwen3.5:2b", "qwen3.5:4b", "qwen2.5:3b"],
               "codigo": ["qwen2.5-coder:7b", "qwen3.5:9b"], "intermedio": ["qwen3.5:4b"], "vision": ["qwen3.5:9b", "qwen3.5:4b", "gemma3:4b"]}
 IMAGEN_EN_TEXTO = re.compile(r"[\w\\/:.-]+\.(png|jpe?g|webp|bmp|gif)\b", re.I)
@@ -138,7 +140,8 @@ class Asistente:
     def _embeber_en_la_pc(config):
         """Embeddings con Ollama cuando el proveedor de la nube no los da. None si Ollama no está o no tiene el modelo
         (la memoria sigue funcionando, solo sin búsqueda por significado)."""
-        local = MotorOllama(config.ollama_url, keep_alive=config.keep_alive, num_ctx=config.contexto_tokens)
+        # en modo nube la PC solo calcula esto de vez en cuando: el modelo se descarga enseguida y no se queda en la RAM
+        local = MotorOllama(config.ollama_url, keep_alive=RETENER_EMBEDDINGS, num_ctx=config.contexto_tokens)
         if config.modelo_embeddings not in local.modelos():
             return None
         return lambda t: local.embeber(config.modelo_embeddings, t)
@@ -202,6 +205,10 @@ class Asistente:
         self.cola: ColaTrabajos | None = None
         self.abrir_github = None           # para pruebas: un GitHub de mentira en lugar de urlopen
         self.mente = Mente(Path(config.ruta_datos) / "mente")    # versión 9: memoria de trabajo, recuerdos, lecciones y pendientes
+        try:
+            self.mente.limpiar()       # lo que las reglas actuales ya no guardarían (lecciones falsas, pendientes vencidos)
+        except (OSError, ValueError):
+            pass
         self.turno = threading.Lock()
 
     @classmethod
@@ -369,6 +376,11 @@ class Asistente:
         entorno.delegar = lambda rol, tarea: especialistas_mod.delegar(
             self.motor, eleccion.modelo, rol, tarea, todas, permitir_herramienta, al_evento=ev, cancelar=cancelar).para_el_principal()
 
+        # se vigila primero la carpeta que pidió el usuario (la de trabajo puede ser todo su perfil y llegar al tope)
+        pedida = ruta_pedida(texto)
+        vigiladas = list(dict.fromkeys(str(x) for x in ([pedida] if pedida else []) + [entorno.carpeta]))
+        antes_del_turno = {k: v for c in vigiladas for k, v in foto_de_carpeta(c).items()}
+
         def eventos(tipo: str, datos: dict) -> None:
             if tipo == "herramienta":
                 ev("herramienta", {"nombre": datos["nombre"], "texto": f"Uso {datos['nombre']}"})
@@ -388,18 +400,26 @@ class Asistente:
             conv.calibrar(conv.para_modelo(sistema), r.metricas.tokens_entrada)
         final = r.texto
         usadas = list(r.usadas)
+        # lo que crearon los programas (ejecutar_python, comandos) también es entrega: si no, «no hay audio» aunque exista
+        sumar_nuevos(entorno.creados, vigiladas, antes_del_turno)
 
         # 9. ¿quedó terminado? Se mide contra lo que pidió (secciones, páginas, diapositivas, duración…) y se corrige una vez
         resultados = comprobar(criterios, entorno.creados, final) if criterios and r.se_detuvo != "cancelado" else []
         if any(x.cumple is False for x in resultados):
             ev("estado", {"texto": "La entrega no cumple todo lo que pediste; lo corrijo."})
             conv.agregar({"role": "user", "content": para_corregir(resultados)})
-            r2 = agente(self.motor, eleccion.modelo, conv.para_modelo(sistema), caja, permitir_herramienta,
-                        max_vueltas=3 if ahorro else 6,
-                        al_evento=eventos, pensar=pensar, cancelar=cancelar)
-            conv.mensajes = r2.mensajes[1:]
-            final, usadas = r2.texto, usadas + list(r2.usadas)
-            ev("reemplazar", {"texto": final})
+            try:
+                r2 = agente(self.motor, eleccion.modelo, conv.para_modelo(sistema), caja, permitir_herramienta,
+                            max_vueltas=3 if ahorro else 6,
+                            al_evento=eventos, pensar=pensar, cancelar=cancelar)
+            except ErrorMotor as e:  # se entrega lo hecho; el informe dirá qué criterio no se cumplió
+                ev("estado", {"texto": f"No pude hacer la corrección ahora ({corto(str(e), 120)}); entrego lo hecho."})
+                r2 = None
+            if r2 is not None:
+                conv.mensajes = r2.mensajes[1:]
+                final, usadas = (r2.texto.strip() or final), usadas + list(r2.usadas)
+                ev("reemplazar", {"texto": final})
+            sumar_nuevos(entorno.creados, vigiladas, antes_del_turno)
             resultados = comprobar(criterios, entorno.creados, final)
 
         # 10. segundo par de ojos
@@ -531,18 +551,29 @@ class Asistente:
         ev("estado", {"texto": "Reviso la entrega con un segundo par de ojos…"})
         otra = getattr(self.motor, "segunda_opinion", None)     # que revise otra IA distinta de la que trabajó
         motor_rev = otra() if callable(otra) else self.motor
-        rev = revisar_entrega(motor_rev, eleccion.modelo, texto, self._texto_entrega(entorno.creados, final), tipo, evidencia)
+        try:
+            rev = revisar_entrega(motor_rev, eleccion.modelo, texto, self._texto_entrega(entorno.creados, final), tipo, evidencia)
+        except ErrorMotor as e:      # sin IA libre para revisar: se entrega lo hecho, sin tirarlo
+            ev("estado", {"texto": f"No pude pedir la revisión independiente ahora ({corto(str(e), 120)}); entrego lo hecho."})
+            return final + "\n\n(No hubo revisión independiente: las IAs del equipo estaban ocupadas en ese momento.)", None
         if getattr(motor_rev, "quien", ""):
             ev("estado", {"texto": f"Revisó otra IA: {motor_rev.quien}."})
         rev = sin_contradicciones(rev, entorno.creados)
         if not rev.aprobado and rev.para_corregir():
             ev("estado", {"texto": "El revisor encontró problemas; los corrijo."})
             conv.agregar({"role": "user", "content": rev.para_corregir()})
-            r2 = agente(self.motor, eleccion.modelo, conv.para_modelo(sistema), caja, permitir_herramienta, max_vueltas=5,
-                        pensar=pensar, cancelar=cancelar)
+            try:
+                r2 = agente(self.motor, eleccion.modelo, conv.para_modelo(sistema), caja, permitir_herramienta, max_vueltas=5,
+                            pensar=pensar, cancelar=cancelar)
+            except ErrorMotor as e:  # la corrección no pudo hacerse ahora: se entrega lo hecho y se dice qué faltó corregir
+                ev("estado", {"texto": f"No pude corregir lo que vio el revisor ({corto(str(e), 120)}); entrego lo hecho."})
+                return final + "\n\n**No pude** corregir lo que señaló el revisor (las IAs estaban ocupadas): " + \
+                    "; ".join(p.que for p in rev.graves()[:3]) + ". Pídemelo de nuevo en un minuto.", rev
             conv.mensajes = r2.mensajes[1:]
-            final = r2.texto
+            # si la corrección terminó sin texto (se le acabaron las vueltas en herramientas), queda el resumen anterior
+            final = r2.texto.strip() or final
             ev("reemplazar", {"texto": final})
+            rev.corregido = True
             return final + "\n\n(Un revisor independiente encontró problemas y los corregí: " + \
                 "; ".join(p.que for p in rev.graves()[:3]) + ")", rev
         ev("revision", {"texto": rev.a_texto(), "aprobado": rev.aprobado})
@@ -583,6 +614,8 @@ class Asistente:
         if cmd == "/mente":
             if resto.startswith("olvida"):
                 return self.mente.olvidar(resto[len("olvida"):])
+            if resto.startswith("limpia"):
+                return self.mente.limpiar()
             return self.mente.resumen(self._ultima_conversacion)
         if cmd == "/recuerdas":
             eps = self.mente.buscar(resto)
@@ -1028,3 +1061,43 @@ class Asistente:
                             "embeddings": self.modelo_embeddings},
                 "contexto": self.motor.num_ctx, "habilidades": len(self.biblioteca.habilidades), "recuerdos": len(self.memoria.hechos),
                 "nube": {"configurada": self.nube.configurado(), "restantes": self.nube.cuota.restantes(self.config.nube_modelo)}}
+
+
+IGNORAR_CARPETAS = {".git", "__pycache__", "node_modules", ".venv", "venv", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
+MAX_ARCHIVOS_FOTO = 3000
+
+
+def foto_de_carpeta(carpeta) -> dict[str, float]:
+    """Ruta → fecha de cambio de los archivos de la carpeta de trabajo (hasta 2 niveles y 3000 archivos: barato)."""
+    foto: dict[str, float] = {}
+    try:
+        base = Path(carpeta)
+        pendientes = [(base, 0)]
+        while pendientes and len(foto) < MAX_ARCHIVOS_FOTO:
+            actual, nivel = pendientes.pop()
+            for p in actual.iterdir():
+                if p.name in IGNORAR_CARPETAS or p.name.startswith("."):
+                    continue
+                if p.is_dir():
+                    if nivel < 2:
+                        pendientes.append((p, nivel + 1))
+                elif len(foto) < MAX_ARCHIVOS_FOTO:
+                    foto[str(p)] = p.stat().st_mtime
+    except OSError:
+        pass
+    return foto
+
+
+def sumar_nuevos(creados: list[str], carpetas: list[str], antes: dict[str, float]) -> None:
+    """Agrega a la entrega lo que apareció o cambió en las carpetas vigiladas (sin repetir)."""
+    for carpeta in carpetas:
+        for nuevo in archivos_nuevos(carpeta, antes):
+            if nuevo not in creados:
+                creados.append(nuevo)
+
+
+def archivos_nuevos(carpeta, antes: dict[str, float]) -> list[str]:
+    """Archivos que aparecieron o cambiaron desde la foto, del más viejo al más nuevo."""
+    despues = foto_de_carpeta(carpeta)
+    nuevos = [(t, r) for r, t in despues.items() if r not in antes or t > antes[r]]
+    return [r for _, r in sorted(nuevos)]

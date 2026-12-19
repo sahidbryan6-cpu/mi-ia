@@ -17,6 +17,8 @@ import json
 import math
 import shutil
 import subprocess
+
+from ..herramientas.prioridad import opciones_ligeras
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -258,7 +260,7 @@ def renderizar(g: Guion, salida: str | Path, crf: int = 20, nota=lambda _: None)
     if g.audio:
         cmd += ["-i", g.audio, "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest"]
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(salida)]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE, **opciones_ligeras())
     total = 0
     try:
         for i, e in enumerate(g.escenas):
@@ -344,7 +346,7 @@ def fotogramas_clave(ruta: str | Path, tiempos: list[float], carpeta: str | Path
 
 
 def _correr(cmd: list[str]) -> None:
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600)
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600, **opciones_ligeras())
     if r.returncode != 0:
         raise RuntimeError(f"ffmpeg falló: {r.stderr[-600:]}")
 

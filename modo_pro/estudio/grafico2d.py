@@ -12,6 +12,7 @@ marca. El programa:
 from __future__ import annotations
 
 import math
+import random
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -242,8 +243,18 @@ def _dibujar(lz: Lienzo, plantilla: str, c: dict, m: Marca, formato: str, despla
         if c.get("texto"):
             y += lz.texto(c["texto"], mg, y, ancho_util, cuerpo, m.texto, m.fuente_texto, False, 3, tipo="cuerpo")
     fin_contenido = y
-    # pie: llamado a la acción y marca
     alto_boton = cuerpo * 2.4
+    # el espacio que sobra no se deja vacío: la imagen que dieron o una composición con los colores de la marca
+    if plantilla in ("evento", "dato", "cita", "anuncio") and c.get("decoracion", True) is not False:
+        zona_y = fin_contenido + mg * 0.4
+        zona_h = (bottom - alto_boton) - mg * 0.6 - zona_y
+        if zona_h > H * 0.2:
+            if c.get("imagen") and plantilla != "anuncio":
+                lz.imagen(c["imagen"], mg, zona_y, ancho_util, zona_h, radio=corto * 0.025)
+            elif not c.get("imagen"):
+                _composicion(lz, mg, zona_y, ancho_util, zona_h, m, str(c.get("titulo", "")))
+            fin_contenido = zona_y + zona_h
+    # pie: llamado a la acción y marca
     if c.get("llamado"):
         import cairocffi as cairo
         lz.c.select_font_face(m.fuente_texto, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
@@ -258,6 +269,40 @@ def _dibujar(lz: Lienzo, plantilla: str, c: dict, m: Marca, formato: str, despla
         lz.texto(c.get("logo", m.nombre), W / 2, bottom - alto_boton + (alto_boton - cuerpo * 1.18) / 2, W / 2 - mg, cuerpo,
                  acento if plantilla != "producto" else m.texto, m.fuente_titulos, True, 1, alinear="derecha", tipo="logo")
     return fin_contenido, bottom - alto_boton
+
+
+def _composicion(lz: Lienzo, x: float, y: float, w: float, h: float, m: Marca, semilla: str) -> None:
+    """Composición geométrica (círculo de marca, anillos, retícula de puntos) para llenar el espacio libre con intención.
+    Es determinista (depende del título) para que PNG, PDF, SVG y la versión sin texto salgan iguales."""
+    rnd = random.Random(sum(ord(ch) * (i + 1) for i, ch in enumerate(semilla)) or 7)
+    r = min(w * 0.3, h / 3.1)          # el anillo exterior (1.5 r) cabe completo en el alto; solo puede salir por la derecha
+    cx = x + w - r * rnd.uniform(0.85, 1.05)
+    cy = y + h / 2
+    lz.c.save()
+    lz.c.rectangle(x, y, w + (lz.ancho - x - w), h)     # nada se sale de la zona libre (puede tocar el borde derecho)
+    lz.c.clip()
+    lz.color(m.primario, 0.9)
+    lz.c.arc(cx, cy, r, 0, 2 * math.pi)
+    lz.c.fill()
+    lz.c.set_line_width(max(2.0, r * 0.035))
+    for k, alfa in ((1.25, 0.55), (1.5, 0.3)):
+        lz.color(m.secundario, alfa)
+        lz.c.arc(cx, cy, r * k, 0, 2 * math.pi)
+        lz.c.stroke()
+    ang = rnd.uniform(0, 2 * math.pi)                   # una «luna» sobre el anillo: da dirección a la composición
+    lz.color(m.secundario)
+    lz.c.arc(cx + math.cos(ang) * r * 1.25, cy + math.sin(ang) * r * 1.25, r * 0.12, 0, 2 * math.pi)
+    lz.c.fill()
+    paso = max(14.0, min(w, h) * 0.075)                 # retícula de puntos a la izquierda, en el color del texto, tenue
+    columnas = max(2, int((w - 2.6 * r) / paso))
+    filas = max(2, int(h * 0.7 / paso))
+    for i in range(columnas):
+        for j in range(filas):
+            lz.color(m.texto, 0.16)
+            lz.c.arc(x + paso * 0.5 + i * paso, y + h * 0.15 + j * paso, paso * 0.09, 0, 2 * math.pi)
+            lz.c.fill()
+    lz.c.restore()
+    lz.diseno.elementos.append(Elemento("forma", (x, y, w, h), m.primario))
 
 
 def color_legible(color: str, fondo: str, minimo: float = 4.5) -> str:

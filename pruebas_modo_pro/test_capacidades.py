@@ -393,3 +393,37 @@ def test_herramienta_buscar_web_pasa_la_fuente(tmp_path):
     salida = crear_caja(e).ejecutar(LlamadaHerramienta("buscar_web", {"consulta": "redes sociales ansiedad", "fuente": "academico"}),
                                     permitir=lambda h, a: True).texto
     assert "doi.org" in salida and any("openalex" in u for u in pedidas)
+
+
+def test_los_programas_que_lanza_mi_ia_van_con_prioridad_baja(tmp_path):
+    """Lo pesado (ffmpeg, scripts) no debe congelar la PC: Windows atiende primero lo del usuario."""
+    import os
+    import sys
+    from modo_pro.herramientas.comandos import Comandos
+    from modo_pro.herramientas.prioridad import opciones_ligeras
+    from modo_pro.nucleo.permisos import Politica
+    if os.name != "nt":
+        pytest.skip("la prioridad de Windows solo se mide en Windows")
+    assert opciones_ligeras()["creationflags"] & 0x4000          # BELOW_NORMAL_PRIORITY_CLASS
+    script = ("import ctypes; k = ctypes.windll.kernel32; k.GetCurrentProcess.restype = ctypes.c_void_p; "
+              "k.GetPriorityClass.argtypes = [ctypes.c_void_p]; print(k.GetPriorityClass(k.GetCurrentProcess()))")
+    r = Comandos(Politica([str(tmp_path)], lambda s: True, True)).ejecutar([sys.executable, "-c", script], tmp_path)
+    assert r.ok and r.salida.strip() == str(0x4000), r.salida
+
+
+
+def test_en_modo_nube_el_modelo_de_busqueda_no_se_queda_en_la_ram(monkeypatch):
+    from modo_pro import asistente as A
+    vistos = {}
+
+    class OllamaQueAnota:
+        def __init__(self, url, keep_alive="10m", **kw):
+            vistos["keep_alive"] = keep_alive
+        def modelos(self):
+            return ["qwen3-embedding:0.6b"]
+        def embeber(self, modelo, t):
+            return [[0.0]]
+
+    monkeypatch.setattr(A, "MotorOllama", OllamaQueAnota)
+    cfg = Config(modelo_embeddings="qwen3-embedding:0.6b", keep_alive="10m")
+    assert A.Asistente._embeber_en_la_pc(cfg) is not None and vistos["keep_alive"] == "30s"

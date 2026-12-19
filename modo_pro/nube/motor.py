@@ -197,6 +197,9 @@ class MotorNube:
                         continue
                     # ocupado de verdad: que siga el siguiente modelo de la cadena, sin bloquear este todo el día
                     raise ErrorCuota(f"{modelo} está ocupado ahora mismo (límite {('por minuto' if tipo == 'minuto' else 'del proveedor')}).") from e
+                if e.code == 400 and ("DEGRADED" in detalle or "cannot be invoked" in detalle):
+                    # NVIDIA: el modelo está en mantenimiento ahora mismo; que siga el siguiente modelo o proveedor
+                    raise ErrorCuota(f"{modelo} está ocupado ahora mismo (el proveedor lo tiene en mantenimiento).") from e
                 if e.code == 413 or "tokens_limit_reached" in detalle or "too large" in detalle.lower():
                     raise ErrorLimiteTokens(f"La petición no cabe en el límite de {modelo}.") from e
                 if e.code in (401, 403):
@@ -338,6 +341,8 @@ class MotorNube:
 MotorGitHub = MotorNube     # nombre anterior (versión 8 con GitHub Models)
 
 
+RONDAS_EQUIPO = 2          # si todo el equipo está ocupado, una segunda vuelta después de esperar
+ESPERA_EQUIPO = 25.0       # segundos: lo que tarda en reiniciarse un límite por minuto
 AGENTE = "MiIA/2.0 (asistente personal; uso personal)"
 MAX_MODELOS_POR_PEDIDO = 3      # cuántos modelos distintos se prueban en un mismo pedido antes de rendirse
 ENFRIAMIENTO_OCUPADO = 300.0    # segundos que descansa un modelo que respondió "ocupado"
@@ -372,6 +377,8 @@ class MotorRotativo:
         self.ocupados: dict[str, float] = {}   # modelo → hasta cuándo no se le vuelve a preguntar
         self.extras: list = []             # Groq, Gemini (extras.py): se usan antes del modelo de la PC
         self._avisado_extra = ""
+        self._fallos_extra: dict[str, str] = {}     # por qué falló cada IA del equipo en este pedido
+        self.dormir = time.sleep                     # se cambia en las pruebas
         self.ultimo = ""                   # qué proveedor contestó la última vez (para pedir una segunda opinión a otro)
         self.tarea = ""                    # qué hace el equipo ahora (planificar, investigar, programar…): ver EQUIPO
         self._avisados_tarea: set = set()
@@ -450,19 +457,32 @@ class MotorRotativo:
 
     def _en_la_nube(self, modelo: str, mensajes: list[dict], herramientas: list[dict] | None = None, **kw) -> Respuesta:
         agotados: list[str] = []
+        self._fallos_extra = {}
         papel = self.papeles.get(modelo, "general")
         tarea = self.tarea or TAREA_DE_PAPEL.get(papel, "general")
         papel_extra = "rapido" if tarea == "platicar" else ("rapido" if papel == "rapido" else "general")
-        probado_principal = False
-        for clave in self.orden(tarea):
-            if clave == self.base.proveedor.clave:
-                probado_principal = True
-                res = self._con_principal(modelo, agotados, mensajes, herramientas, **kw)
-            else:
-                extra = next((e for e in self.extras if e.proveedor.clave == clave), None)
-                res = self._con_extra(extra, papel_extra, mensajes, herramientas, tarea, probado_principal, **kw) if extra else None
-            if res is not None:
-                return res
+        for ronda in range(RONDAS_EQUIPO):
+            probado_principal = False
+            for clave in self.orden(tarea):
+                if clave == self.base.proveedor.clave:
+                    probado_principal = True
+                    res = self._con_principal(modelo, agotados, mensajes, herramientas, **kw)
+                else:
+                    extra = next((e for e in self.extras if e.proveedor.clave == clave), None)
+                    res = self._con_extra(extra, papel_extra, mensajes, herramientas, tarea, probado_principal, **kw) if extra else None
+                if res is not None:
+                    return res
+            # todos fallaron, pero si al equipo le quedan consultas es un límite por minuto o un momento ocupado:
+            # esperar un poco y volver a intentar es mejor que tirar el trabajo
+            if ronda < RONDAS_EQUIPO - 1 and self._fallos_extra and any(e.restantes() > 0 for e in self.extras):
+                self._avisar(f"Todas las IAs del equipo están ocupadas este momento; espero {ESPERA_EQUIPO:.0f} s y reintento.")
+                self.dormir(ESPERA_EQUIPO)
+                self._fallos_extra = {}
+                self.ocupados.clear()                       # ya descansaron: en la segunda vuelta se vuelven a probar
+                for e in self.extras:
+                    getattr(getattr(e, "motor", None), "ocupados", {}).clear()
+                continue
+            break
         return self._sin_cuota(agotados, mensajes, herramientas, papel=papel, probar_extras=False, **kw)
 
     def _con_extra(self, extra, papel: str, mensajes, herramientas, tarea: str, despues_del_principal: bool, **kw):
@@ -472,7 +492,8 @@ class MotorRotativo:
             res = extra.conversar(papel, mensajes, herramientas, **kw)
         except ErrorPrivacidad:
             raise
-        except ErrorNube:
+        except ErrorNube as e:
+            self._fallos_extra[extra.titulo] = str(e)
             return None
         if despues_del_principal or self._restantes_propias() == 0:   # no fue elección: el principal no tenía consultas
             if self._avisado_extra != extra.titulo:          # se avisa una vez, no en cada vuelta
@@ -521,7 +542,8 @@ class MotorRotativo:
                 res = extra.conversar(papel, mensajes, herramientas, **kw)
             except ErrorPrivacidad:
                 raise
-            except ErrorNube:
+            except ErrorNube as e:
+                self._fallos_extra[extra.titulo] = str(e)
                 continue
             if self._avisado_extra != extra.titulo:          # se avisa una vez, no en cada vuelta
                 self._avisado_extra = extra.titulo
@@ -545,6 +567,14 @@ class MotorRotativo:
         if agotados and not del_dia:
             raise ErrorCuota(f"Los modelos gratis de {self.base.proveedor.titulo} están ocupados ahora mismo "
                              f"({', '.join(agotados)}). Intenta de nuevo en un minuto o activa el respaldo local (/nube respaldo si).")
+        con_consultas = [e.titulo for e in self.extras if e.restantes() > 0]
+        if con_consultas:
+            # al equipo todavía le quedan consultas hoy: fallaron por estar ocupadas o por un error pasajero, no por el día
+            motivos = "; ".join(f"{t}: {m[:90]}" for t, m in self._fallos_extra.items() if t in con_consultas)
+            raise ErrorCuota(f"{self.base.proveedor.titulo} ya no tiene consultas hoy y {', '.join(con_consultas)} no "
+                             "pudieron contestar en este momento (ocupadas o con una falla pasajera"
+                             + (f": {motivos}" if motivos else "") + "). Todavía les quedan consultas de hoy: "
+                             "intenta de nuevo en un minuto.")
         con_llave = ", ".join(e.titulo for e in self.extras)
         raise ErrorCuota(f"Se acabaron por hoy las consultas gratis de {self.base.proveedor.titulo}"
                          + (f" y de tus otras IAs gratis ({con_llave})" if con_llave else "") + ". "

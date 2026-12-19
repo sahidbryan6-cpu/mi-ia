@@ -162,6 +162,10 @@ def _titulos_docx(archivo: Path) -> list[str]:
             and p.text.strip()]
 
 
+NO_SON_SECCION = re.compile(r"^(?:\d+[.)]?\s*)?(?:referencias|bibliografia|fuentes|indice|contenido|tabla de contenido|anexos?|"
+                            r"apendices?|glosario|portada|agradecimientos)\b")
+
+
 def _titulos_texto(texto: str) -> list[str]:
     return [l.lstrip("#").strip() for l in texto.splitlines() if re.match(r"^#{1,2}\s+\S", l)]
 
@@ -189,6 +193,8 @@ def _comprobar_uno(c: Criterio, por_ext: dict, principal: Path | None, contenido
         docx = por_ext.get("docx")
         titulos = _titulos_docx(docx) if docx else _titulos_texto(contenido)
         if c.tipo == "secciones":
+            # «3 secciones» son de desarrollo: Referencias, Índice, Anexos y la portada no cuentan
+            titulos = [x for x in titulos if not NO_SON_SECCION.search(_normal(x))]
             return Resultado(c, _cumple_numero(len(titulos), c), f"tiene {len(titulos)}: {', '.join(titulos[:8]) or 'ninguna'}")
         faltan = [n for n in c.valor if not any(_normal(n)[:8] in _normal(t) for t in titulos)]
         return Resultado(c, not faltan, "están todas" if not faltan else "faltan: " + ", ".join(faltan))
